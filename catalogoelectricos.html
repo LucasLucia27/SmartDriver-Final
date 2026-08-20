@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Catalogo.css">
+    <link rel="icon" type="image/png" href="img/Favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Catálogo</title>
+</head>
+<body>
+    <!-- ENCABEZADO -->
+
+    <header>
+        <div class="logo">
+            <img src="img/SMART_DRIVER__3_-removebg-preview.png" alt="Smart Driver">
+            <h1 id="titulo-catalogo">SMARTDRIVER</h1>
+        </div>
+
+        <nav class="menu">
+            <a id="navInicio" href="welcome.html" class="page-link">INICIO</a>
+            <a id="navCatalogo" href="catalogo.html" class="page-link">CATÁLOGO</a>
+            <a id="navRecursos" href="Recursos.html" class="page-link">RECURSOS</a>
+            <a id="navContacto" href="contactos.html" class="page-link">CONTACTO</a>
+            <button id="idiomaBtnEs" class="idioma-btn">
+                <img src="img/ESP.png" alt="Español">
+            </button>
+            <button id="idiomaBtnEN" class="idioma-btn">
+                <img src="img/UK.png" alt="English">
+            </button>
+        </nav>
+    </header>
+    
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="catalogo">
+        <h2 id="exploralosvehiculos" class="titulo-catalogo">Explora los Vehículos</h2>
+
+        <div class="categorias">
+            <a id="autosElectricos" href="#" class="seleccionado">Autos Eléctricos</a>
+            <a id="AutosDeportivos" href="Catalogodeportivo.html">Autos Deportivos</a>
+            <a id="Camionetas" href="catalogo.html" >Camionetas</a>
+        </div>
+
+        <div class="linea"></div>
+
+        <section class="tarjetas">
+            <article class="tarjeta">
+                <img src="img/prius.jpg" alt="Prius">
+                <div class="info">
+                    <span class="año">2026</span>
+                    <h3 id="Prius">Prius</h3>
+                    <p id="Hecha">Dinamica con o sin movimiento.</p>
+                    <span class="precio">$28,550</span>
+                    <small>MSRP inicial</small>
+                    <div class="botones">
+                        <a id="Explorar" href="explorar_prius.html" class="btn">Explorar</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <img src="img/corolla.png" alt="Corolla Hybrid">
+                <div class="info">
+                    <span class="año">2026</span>
+                    <h3>Corolla Hybrid</h3>
+                    <p id="Equipada">Alegria y felicidad en cada viaje.</p>
+                    <span class="precio">$24,975</span>
+                    <small>MSRP inicial</small>
+                    <div class="botones">
+                        <a id="Explora2" href="#" class="btn">Explorar ></a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <img src="img/bz.jpg" alt="bZ">
+                <div class="info">
+                    <span class="año">2026</span>
+                    <h3 id="bZ">bZ</h3>
+                    <p id="Hecha2">Hecha para moverte. Diseñada para electrizarte.</p>
+                    <span class="precio">$34,900</span>
+                    <small>MSRP inicial</small>
+                    <div class="botones">
+                        <a id="Explorar3" href="#" class="btn">Explorar</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <img src="img/camry.jpg" alt="Camry">
+                <div class="info">
+                    <span class="año">2026</span>
+                    <h3 id="Camry">Camry</h3>
+                    <p id="Equipada2">Siente la emocion cada dia en estilo.</p>
+                    <span class="precio">$29,300</span>
+                    <small>MSRP inicial</small>
+                    <div class="botones">
+                        <a id="Explora4" href="#" class="btn">Explorar ></a>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        </main>
+
+        <!-- ================= CONTACTO ================= -->
+  <section class="contacto" id="contacto">
+    <span id="contactoTag" class="contacto-tag">CONTACTO</span>
+    <h2 id="contactoTitle">Estamos para ayudarte</h2>
+    <p  id="contactoDescription" class="contacto-sub">¿Tienes preguntas o deseas más información sobre nuestros vehículos y servicios?</p>
+
+    <div class="contacto-cards">
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/direccion.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-solid fa-map-location-dot"></i>
+        </div>
+        <h3 id="direccionTitle">Dirección</h3>
+        <p id="direccionDescription">Centro Supérate David FEGRJ</p>
+      </div>
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/telefono.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-solid fa-phone"></i>
+        </div>
+        <h3 id="telefonoTitle">Teléfono</h3>
+        <p>6906-6728</p>
+      </div>
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/correo.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-regular fa-envelope"></i>
+        </div>
+        <h3 id="correoTitle">Correo</h3>
+        <p id="correoDescription">Smart.Driver2027@outlook.com</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+
+      <div class="footer-col footer-brand">
+        <img src="img/SMART_DRIVER__3_-removebg-preview.png" alt="Smart Driver" onerror="this.style.display='none'">
+        <div class="footer-brand-text">
+          <b>SMART<span class="accent">DRIVER</span></b>
+          <span id="footerDescription">Conduce informado, llega seguro</span>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-col footer-hours">
+        <div class="clock-icon"><i class="fa-regular fa-clock"></i></div>
+        <div>
+          <b id="horarioTitle">Lunes a Viernes</b>
+          <span>8:00 a.m. - 6:00 p.m.</span>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-col footer-social">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#" aria-label="Facebook" class="fb-circle"><i class="fa-brands fa-facebook-f"></i></a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span id="copy">Copyright@SmartDriver</span>
+    </div>
+
+  </footer>
+  
+
+    <div class="transition-overlay"></div>
+    <script src="catalogoelectico.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Driver - Recursos</title>
+
+    <link rel="stylesheet" href="llantas-repuestos-recursos.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="img/Favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ===================== -->
+    <!-- ENCABEZADO (HEADER) -->
+    <!-- Contiene el logo y el menú de navegación -->
+    <!-- ===================== -->
+
+    <header>
+    <nav>
+
+        <div class="logo">
+            <img src="img/SMART_DRIVER__3_-removebg-preview.png" alt="Logo">
+            <h2>SMARTDRIVER</h2>
+        </div>
+
+        <div class="menu">
+
+            <a id="navInicio" href="welcome.html">INICIO</a>
+            <a id="navCatalogo" href="catalogo.html">CATÁLOGO</a>
+            <a id="navRecursos" href="Recursos.html" class="activo">RECURSOS</a>
+            <a id="navContacto" href="contactos.html">CONTACTO</a>
+
+            <button id="idiomaBtnEs" class="idioma-btn">
+                <img src="img/ESP.png" alt="Español">
+            </button>
+
+            <button id="idiomaBtnEN" class="idioma-btn">
+                <img src="img/UK.png" alt="English">
+            </button>
+
+        </div>
+
+    </nav>
+</header>
+
+    <!-- ===================== -->
+    <!-- BANNER PRINCIPAL -->
+    <!-- Imagen con el título de la página -->
+    <!-- ===================== -->
+
+    <section class="banner-llantas">
+
+    <div class="banner-overlay"></div>
+
+    <div class="banner-contenido">
+
+        <div class="banner-info">
+
+            <div class="icono">
+                <img src="img/imagen 5.png" alt="Llantas y Repuestos">
+            </div>
+
+            <div class="texto">
+                <h1 id="titulo">LLANTAS Y REPUESTOS EN PANAMÁ</h1>
+                <p id="texto">Encuentra llantas y repuestos cerca de ti</p>
+            </div>
+
+        </div>
+
+        <div class="banner-img">
+            <img src="img/llantas y reppuestos.png" alt="Llantas y Repuestos">
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <!-- ===================== -->
+    <!-- BARRA DE BÚSQUEDA -->
+    <!-- Ubicación + buscador + botón de ubicación -->
+    <!-- ===================== -->
+
+   <section class="busqueda">
+
+        <button id="ubicacion" class="ubicacion">
+
+             Ciudad de David, Chiriquí
+
+        </button>
+
+    <div class="search">
+        <input
+            id="busqueda"
+            type="text"
+            placeholder="Buscar por nombre o por dirección"
+            autocomplete="off">
+        <ul id="sugerencias" class="lista-sugerencias"></ul>
+        <button id="btnBuscar" type="button" aria-label="Buscar">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+    </div>
+
+    <button id="miUbicacion" type="button" class="miubicacion">
+        MI UBICACIÓN
+    </button>
+
+</section>
+
+    <div id="resultadoBusqueda" class="resultado-busqueda"></div>
+
+
+
+     <!-- ===================== -->
+    <!-- CONTENIDO PRINCIPAL -->
+    <!-- Filtros y mapa -->
+    <!-- ===================== -->
+
+    <section class="contenedor">
+
+       
+        <aside class="filtros">
+
+            <h2 id="tipo-categoria">Categoría</h2>
+
+            <label>
+            <input type="checkbox" value="Llantas">
+            <span id="llantas">Llantas</span>
+            </label>
+
+            <label>
+            <input type="checkbox" value="Repuestos">
+            <span id="repuestos">Repuestos</span>
+            </label>
+
+
+            <h2 id="horario-atencion">Horario de Atención</h2>
+
+            <label>
+            <input type="checkbox">
+            <span id="abiertoAhora">Abierto ahora</span>
+            </label>
+
+            <label>
+            <input type="checkbox">
+            <span id="veinticuatroHoras">24 Horas</span>
+            </label>
+
+        </aside>
+
+
+        <div class="mapa">
+            <div id="map"></div>
+        </div>
+
+    </section>
+
+    <!-- ===================== -->
+<!-- LISTA DE LLANTAS Y REPUESTOS -->
+<!-- ===================== -->
+
+<section class="lista-llantas">
+
+    <!-- Filtros -->
+    <aside class="filtro-calificacion">
+
+        <h2 id="calificacion-minima">Calificación Mínima</h2>
+
+        <label><input type="checkbox" class="rating-filter" value="5"><span>★★★★★</span></label>
+
+        <label><input type="checkbox" class="rating-filter" value="4"><span>★★★★</span></label>
+
+        <label><input type="checkbox" class="rating-filter" value="3"><span>★★★</span></label>
+
+        <label><input type="checkbox" class="rating-filter" value="2"><span>★★</span></label>
+
+        <label><input type="checkbox" class="rating-filter" value="1"><span>★</span></label>
+
+        <button id="limpiarFiltros">
+            Limpiar Filtros
+        </button>
+
+    </aside>
+
+
+    <!-- Tarjetas -->
+
+    <div class="llantas">
+
+        <!-- Negocio 1 -->
+
+        <div class="card-llanta" data-rating="4.5" data-nombre="Llantas La Económica" data-tipo="Llantas">
+
+            <img src="img/llantas la economica.jpg" alt="Llantas La Económica">
+
+            <div class="info">
+
+                <h2>Llantas La Económica</h2>
+
+                <div class="rating">
+
+                    <span>(4.5)</span>
+
+                    <span class="estrellas">★★★★☆</span>
+
+                    <span>(72)</span>
+
+                </div>
+
+                <p>Llantería</p>
+
+                <p>Av. Central, David, Provincia de Chiriquí</p>
+
+                <h3>Abierto las 24 horas</h3>
+
+            </div>
+
+        </div>
+
+
+        <!-- Negocio 2 -->
+
+        <div class="card-llanta" data-rating="4.4" data-nombre="Linglong" data-tipo="Llantas">
+
+            <img src="img/linglong.png" alt="Linglong">
+
+            <div class="info">
+
+                <h2>Linglong</h2>
+
+                <div class="rating">
+
+                    <span>(4.4)</span>
+
+                    <span class="estrellas">★★★★☆</span>
+
+                    <span>(178)</span>
+
+                </div>
+
+                <p>Llantería</p>
+
+                <p>Carr. Panamericana, David, Provincia de Chiriquí</p>
+
+                <h3>Abierto • Cierra a las 5PM</h3>
+
+            </div>
+
+        </div>
+
+
+        <!-- Negocio 3 -->
+
+        <div class="card-llanta" data-rating="4.7" data-nombre="KOSMOLLANTAS" data-tipo="Llantas">
+
+            <img src="img/Kosmollantas.png" alt="KOSMOLLANTAS">
+
+            <div class="info">
+
+                <h2>KOSMOLLANTAS</h2>
+
+                <div class="rating">
+
+                    <span>(4.7)</span>
+
+                    <span class="estrellas">★★★★★</span>
+
+                    <span>(33)</span>
+
+                </div>
+
+                <p>Llantería</p>
+
+                <p>Avenida Principal, David, Provincia de Chiriquí</p>
+
+                <h3>Abierto • Cierra a las 6PM</h3>
+
+            </div>
+
+        </div>
+
+
+        <!-- Negocio 4 -->
+
+        <div class="card-llanta" data-rating="4.4" data-nombre="Repuestos Atlantico" data-tipo="Repuestos">
+
+            <img src="img/repuestos atlantico.png" alt="Repuestos Atlantico">
+
+            <div class="info">
+
+                <h2>Repuestos Atlantico</h2>
+
+                <div class="rating">
+
+                    <span>(4.4)</span>
+
+                    <span class="estrellas">★★★★☆</span>
+
+                    <span>(496)</span>
+
+                </div>
+
+                <p>Repuestos</p>
+
+                <p>Av. Tomás Armuelles, David, Provincia de Chiriquí</p>
+
+                <h3>Abierto • Cierra a las 5PM</h3>
+
+            </div>
+
+        </div>
+
+
+        <!-- Negocio 5 -->
+
+        <div class="card-llanta" data-rating="4.4" data-nombre="Auto Repuesto y Accesorios David" data-tipo="Repuestos">
+
+            <img src="img/auto repuestos.jpg" alt="Auto Repuesto y Accesorios David">
+
+            <div class="info">
+
+                <h2>Auto Repuesto y Accesorios David</h2>
+
+                <div class="rating">
+
+                    <span>(4.4)</span>
+
+                    <span class="estrellas">★★★★☆</span>
+
+                    <span>(101)</span>
+
+                </div>
+
+                <p>Repuestos</p>
+
+                <p>David, Provincia de Chiriquí</p>
+
+                <h3>Abierto • Cierra a las 6PM</h3>
+
+            </div>
+
+        </div>
+
+
+        <!-- Negocio 6 -->
+
+        <div class="card-llanta" data-rating="4.5" data-nombre="Auto Partes Las Américas" data-tipo="Repuestos">
+
+            <img src="img/auto partes las americas.jpg" alt="Auto Partes Las Américas">
+
+            <div class="info">
+
+                <h2>Auto Partes Las Américas</h2>
+
+                <div class="rating">
+
+                    <span>(4.5)</span>
+
+                    <span class="estrellas">★★★★☆</span>
+
+                    <span>(99)</span>
+
+                </div>
+
+                <p>Repuestos</p>
+
+                <p>Calle 2da Oeste, Doleguita, David, Provincia de Chiriquí</p>
+
+                <h3>Abierto • Cierra a las 6PM</h3>
+
+            </div>
+
+        </div>
+
+
+        <!-- Negocio 7 -->
+
+        <div class="card-llanta" data-rating="4.3" data-nombre="Auto Partes Axel" data-tipo="Repuestos">
+
+            <img src="img/auto partes axel.jpg" alt="Auto Partes Axel">
+
+            <div class="info">
+
+                <h2>Auto Partes Axel</h2>
+
+                <div class="rating">
+
+                    <span>(4.3)</span>
+
+                    <span class="estrellas">★★★★☆</span>
+
+                    <span>(23)</span>
+
+                </div>
+
+                <p>Repuestos</p>
+
+                <p>David, Provincia de Chiriquí</p>
+
+                <h3>Abierto • Cierra a las 6:30PM</h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+</section>
+
+<!-- ================= CONTACTO ================= -->
+  <section class="contacto" id="contacto">
+    <span id="contactoTag" class="contacto-tag">CONTACTO</span>
+    <h2 id="contactoTitle">Estamos para ayudarte</h2>
+    <p  id="contactoDescription" class="contacto-sub">¿Tienes preguntas o deseas más información sobre nuestros vehículos y servicios?</p>
+
+    <div class="contacto-cards">
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/direccion.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-solid fa-map-location-dot"></i>
+        </div>
+        <h3 id="direccionTitle">Dirección</h3>
+        <p id="direccionDescription">Centro Supérate David FEGRJ</p>
+      </div>
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/telefono.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-solid fa-phone"></i>
+        </div>
+        <h3 id="telefonoTitle">Teléfono</h3>
+        <p>6906-6728</p>
+      </div>
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/correo.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-regular fa-envelope"></i>
+        </div>
+        <h3 id="correoTitle">Correo</h3>
+        <p id="correoDescription">Smart.Driver2027@outlook.com</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+
+      <div class="footer-col footer-brand">
+        <img src="img/SMART_DRIVER__3_-removebg-preview.png" alt="Smart Driver" onerror="this.style.display='none'">
+        <div class="footer-brand-text">
+          <b>SMART<span class="accent">DRIVER</span></b>
+          <span id="footerDescription">Conduce informado, llega seguro</span>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-col footer-hours">
+        <div class="clock-icon"><i class="fa-regular fa-clock"></i></div>
+        <div>
+          <b id="horarioTitle">Lunes a Viernes</b>
+          <span>8:00 a.m. - 6:00 p.m.</span>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-col footer-social">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#" aria-label="Facebook" class="fb-circle"><i class="fa-brands fa-facebook-f"></i></a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span id="copy">Copyright@SmartDriver</span>
+    </div>
+
+  </footer>
+
+    <!-- =====================
+         TRANSICIÓN
+    ====================== -->
+
+    <div class="transition-overlay"></div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="llantas-repuestos-recursos.js"></script>
+</body>
+</html>

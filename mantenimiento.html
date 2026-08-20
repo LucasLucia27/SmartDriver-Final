@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Driver - Mantenimiento</title>
+
+    <!-- CSS PRINCIPAL -->
+    <link rel="stylesheet" href="mantenimiento.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- FUENTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="icon" type="image/png" href="img/Favicon.png">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         HEADER / NAV
+    ====================================================== -->
+
+    <header>
+        <nav>
+
+            <div class="logo">
+                <img src="img/SMART_DRIVER__3_-removebg-preview.png" alt="Logo">
+                <h2>SMARTDRIVER</h2>
+            </div>
+
+            <div class="menu">
+
+                <a id="navInicio" href="welcome.html">INICIO</a>
+                <a id="navCatalogo" href="catalogo.html">CATÁLOGO</a>
+                <a id="navRecursos" href="Recursos.html" class="activo">RECURSOS</a>
+                <a id="navContacto" href="contactos.html">CONTACTO</a>
+
+                <button id="idiomaBtnEs" class="idioma-btn">
+                    <img src="img/ESP.png" alt="Español">
+                </button>
+
+                <button id="idiomaBtnEN" class="idioma-btn">
+                    <img src="img/UK.png" alt="English">
+                </button>
+
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- =====================================================
+         BANNER PRINCIPAL
+    ====================================================== -->
+
+    <section class="hero-mantenimiento">
+
+        <div class="hero-contenido">
+
+            <!-- ICONO -->
+            <div class="hero-icono">
+                <i class="fa-solid fa-car"></i>
+            </div>
+
+            <!-- TEXTO -->
+            <div class="hero-texto">
+
+                <h1 id="heroTitle">
+                    Mantenimiento
+                    <span>del vehículo</span>
+                </h1>
+
+                <p id="heroDescription">
+                    Cuida tu carro, evita problemas
+                    <br>
+                    y conduce con mayor seguridad.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         TARJETAS DE MANTENIMIENTO
+    ====================================================== -->
+
+    <main class="contenido-mantenimiento">
+
+        <section class="tarjetas-mantenimiento">
+
+            <!-- =================================================
+                 TARJETA 1 - MANTENIMIENTO BÁSICO
+            ================================================== -->
+
+            <article class="tarjeta">
+
+                <div class="tarjeta-icono">
+                    <img src="img/bannermantenimieno.png" alt="Mantenimiento Básico">
+                </div>
+
+                <h2 id="tarjeta1Title">
+                    Mantenimiento
+                    <br>
+                    Básico
+                </h2>
+
+                <p id="tarjeta1Description">
+                    Aprende qué revisar periódicamente
+                    para mantener tu vehículo en buenas
+                    condiciones.
+                </p>
+
+                <a id="tarjeta1Link" href="#" class="boton">
+                    Ver más
+                </a>
+
+            </article>
+
+            <!-- =================================================
+                 TARJETA 2 - LLANTAS
+            ================================================== -->
+
+            <article class="tarjeta">
+
+                <div class="tarjeta-icono">
+                    <img src="img/SMARTDRIVER.jpg" alt="Llantas">
+                </div>
+
+                <h2 id="tarjeta2Title">
+                    Llantas
+                </h2>
+
+                <p id="tarjeta2Description">
+                    Revisa la presión, el desgaste y
+                    el estado general de tus llantas
+                    para conducir con seguridad.
+                </p>
+
+                <a id="tarjeta2Link" href="Llantas.html" class="boton">
+                    Ver más
+                </a>
+
+            </article>
+
+            <!-- =================================================
+                 TARJETA 3 - ACEITE
+            ================================================== -->
+
+            <article class="tarjeta">
+
+                <div class="tarjeta-icono">
+                    <img src="img/SMARTDRIVER (1).jpg" alt="Aceite">
+                </div>
+
+                <h2 id="tarjeta3Title">
+                    Aceite
+                </h2>
+
+                <p id="tarjeta3Description">
+                    Conoce cuándo revisar y cambiar
+                    el aceite para proteger el motor
+                    de tu vehículo.
+                </p>
+
+                <a id="tarjeta3Link" href="aceite-motor.html" class="boton">
+                    Ver más
+                </a>
+
+            </article>
+
+            <!-- =================================================
+                 TARJETA 4 - FRENOS
+            ================================================== -->
+
+            <article class="tarjeta">
+
+                <div class="tarjeta-icono">
+                    <img src="img/SMARTDRIVER (2).jpg" alt="Frenos">
+                </div>
+
+                <h2 id="tarjeta4Title">
+                    Frenos
+                </h2>
+
+                <p id="tarjeta4Description">
+                    Aprende a identificar señales de
+                    desgaste y problemas en el sistema
+                    de frenos.
+                </p>
+
+                <a id="tarjeta4Link" href="frenos.html" class="boton">
+                    Ver más
+                </a>
+
+            </article>
+
+            <!-- =================================================
+                 TARJETA 5 - BATERÍA
+            ================================================== -->
+
+            <article class="tarjeta">
+
+                <div class="tarjeta-icono">
+                    <img src="img/SMARTDRIVER (4).jpg" alt="Batería">
+                </div>
+
+                <h2 id="tarjeta5Title">
+                    Batería
+                </h2>
+
+                <p id="tarjeta5Description">
+                    Conoce los cuidados básicos para
+                    mantener la batería funcionando
+                    correctamente.
+                </p>
+
+                <a id="tarjeta5Link" href="bateria.html" class="boton">
+                    Ver más
+                </a>
+
+            </article>
+
+            <!-- =================================================
+                 TARJETA 6 - MOTOR
+            ================================================== -->
+
+            <article class="tarjeta">
+
+                <div class="tarjeta-icono">
+                    <i class="fa-solid fa-gears"></i>
+                </div>
+
+                <h2 id="tarjeta6Title">
+                    Motor
+                </h2>
+
+                <p id="tarjeta6Description">
+                    Descubre las revisiones necesarias
+                    para conservar el motor en buen
+                    estado.
+                </p>
+
+                <a id="tarjeta6Link" href="motor.html" class="boton">
+                    Ver más
+                </a>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- =========================================
+         CONTENIDO SECUNDARIO
+    ========================================== -->
+
+    <main class="contenedor">
+
+        <!-- Título -->
+        <section class="titulo-seccion">
+
+            <div class="icono-titulo">
+                <i class="fa-solid fa-calendar-days"></i>
+            </div>
+
+            <h1 id="tituloSeccion">¿Qué deseas revisar?</h1>
+
+        </section>
+
+        <!-- Cuadro principal -->
+        <section class="revision-grid">
+
+            <!-- Tabla mantenimiento -->
+            <div class="tabla-mantenimiento">
+
+                <!-- FILA 1 -->
+                <div class="fila">
+
+                    <div class="icono azul">
+                        <i class="fa-regular fa-eye"></i>
+                    </div>
+
+                    <div class="titulo">
+                        <h3 id="fila1Title">Antes de Conducir</h3>
+                    </div>
+
+                    <div id="fila1Description" class="descripcion">
+                        Luces, llantas y niveles visibles.
+                    </div>
+
+                </div>
+
+                <!-- FILA 2 -->
+                <div class="fila">
+
+                    <div class="icono azul">
+                        <i class="fa-solid fa-calendar-check"></i>
+                    </div>
+
+                    <div class="titulo">
+                        <h3 id="fila2Title">Periódicamente</h3>
+                    </div>
+
+                    <div id="fila2Description" class="descripcion">
+                        Aceites, frenos, batería y filtros.
+                    </div>
+
+                </div>
+
+                <!-- FILA 3 -->
+                <div class="fila">
+
+                    <div class="icono azul">
+                        <i class="fa-solid fa-gauge-high"></i>
+                    </div>
+
+                    <div class="titulo">
+                        <h3 id="fila3Title">Según kilometraje</h3>
+                    </div>
+
+                    <div id="fila3Description" class="descripcion">
+                        Mantenimiento indicado por el fabricante.
+                    </div>
+
+                </div>
+
+                <!-- FILA 4 -->
+                <div class="fila">
+
+                    <div class="icono azul">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+
+                    <div class="titulo">
+                        <h3 id="fila4Title">Anualmente</h3>
+                    </div>
+
+                    <div id="fila4Description" class="descripcion">
+                        Revisado general y comprobación general.
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Panel ATTT -->
+            <aside class="panel-attt">
+
+                <div class="bandera">
+                    <img src="img/523123053038cf9088a59fd9960936bb.webp" alt="Bandera Panamá">
+                </div>
+
+                <h2 id="atttTitle">Revisado Vehicular en Panamá</h2>
+
+                <p id="atttDescription">
+                    El revisado vehicular es una inspección anual relacionada con las
+                    condiciones de seguridad del vehículo. La ATTT indica que debe
+                    realizarse en talleres autorizados y que se verifican elementos
+                    como luces, dirección, suspensión, frenos, neumáticos,
+                    retrovisores y otros componentes.
+                </p>
+
+                <a id="consultar" href="#" class="btn-attt">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                    <span>
+                        Consultar información oficial de la ATTT
+                    </span>
+                </a>
+
+            </aside>
+
+        </section>
+
+        <!-- IMPORTANTE -->
+        <section class="importante-grid">
+
+            <div class="importante-box">
+
+                <div class="icono-alerta">
+                    <i class="fa-solid fa-circle-exclamation"></i>
+                </div>
+
+                <div>
+
+                    <h2 id="importanteTitle">Importante:</h2>
+
+                    <p id="importanteDescription">
+                        Los intervalos de cambio de aceite, filtros, bujías y otros
+                        componentes pueden variar según la marca, modelo, motor y
+                        condiciones de uso. Consulta siempre el manual del propietario.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Panel Sitio Oficial -->
+            <div class="panel-web">
+
+                <i class="fa-solid fa-car-side"></i>
+
+                <div>
+
+                    <p id="panelWebDescription">
+                        La ATTT cuenta con un servicio en línea para consultar
+                        información relacionada con los revisados vehiculares.
+                    </p>
+
+                    <a id="sitioOficial" href="#">
+                        Ir al sitio oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- APRENDER MÁS -->
+        <section class="aprende">
+
+            <h2 id="aprendeTitle">¿Quieres aprender más?</h2>
+
+            <div class="cards">
+
+                <!-- CARD 1 -->
+                <article class="card">
+
+                    <div class="icon-card">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+
+                    <h3 id="guiaMantenimientoTitle">Guía de Mantenimiento</h3>
+
+                    <p id="guiaMantenimientoDescription">
+                        Consejos y explicaciones detalladas para mantener tu vehículo
+                        en buen estado y prolongar su vida útil.
+                    </p>
+
+                    <a id="leerGuia" href="#">
+                        Leer guía
+                        <i class="fa-solid fa-arrow-right-long"></i>
+                    </a>
+
+                </article>
+
+                <!-- CARD 2 -->
+                <article class="card">
+
+                    <div class="icon-card">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+
+                    <h3 id="consejosPrincipiantesTitle">Consejos para principiantes</h3>
+
+                    <p id="consejosPrincipiantesDescription">
+                        Aprende lo básico sobre el cuidado de tu carro de forma fácil,
+                        rápida y con recomendaciones prácticas.
+                    </p>
+
+                    <a id="aprenderMas" href="#">
+                        Aprender más
+                        <i class="fa-solid fa-arrow-right-long"></i>
+                    </a>
+
+                </article>
+
+                <!-- CARD 3 -->
+                <article class="card">
+
+                   
+
+                    <h3 id="informacionRevisadoTitle">Información del revisado en Panamá</h3>
+
+                    <p id="informacionRevisadoDescription">
+                        Requisitos, costos y todo lo que necesitas saber sobre el
+                        proceso oficial de revisión vehicular en Panamá.
+                    </p>
+
+                    <a id="consultarInformacion" href="#">
+                        Consultar información
+                        <i class="fa-solid fa-arrow-right-long"></i>
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+   <!-- ================= CONTACTO ================= -->
+  <section class="contacto" id="contacto">
+    <span id="contactoTag" class="contacto-tag">CONTACTO</span>
+    <h2 id="contactoTitle">Estamos para ayudarte</h2>
+    <p  id="contactoDescription" class="contacto-sub">¿Tienes preguntas o deseas más información sobre nuestros vehículos y servicios?</p>
+
+    <div class="contacto-cards">
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/direccion.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-solid fa-map-location-dot"></i>
+        </div>
+        <h3 id="direccionTitle">Dirección</h3>
+        <p id="direccionDescription">Centro Supérate David FEGRJ</p>
+      </div>
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/telefono.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-solid fa-phone"></i>
+        </div>
+        <h3 id="telefonoTitle">Teléfono</h3>
+        <p>6906-6728</p>
+      </div>
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/correo.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-regular fa-envelope"></i>
+        </div>
+        <h3 id="correoTitle">Correo</h3>
+        <p id="correoDescription">Smart.Driver2027@outlook.com</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+
+      <div class="footer-col footer-brand">
+        <img src="img/SMART_DRIVER__3_-removebg-preview.png" alt="Smart Driver" onerror="this.style.display='none'">
+        <div class="footer-brand-text">
+          <b>SMART<span class="accent">DRIVER</span></b>
+          <span id="footerDescription">Conduce informado, llega seguro</span>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-col footer-hours">
+        <div class="clock-icon"><i class="fa-regular fa-clock"></i></div>
+        <div>
+          <b id="horarioTitle">Lunes a Viernes</b>
+          <span>8:00 a.m. - 6:00 p.m.</span>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+<div class="footer-col footer-social">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#" aria-label="Facebook" class="fb-circle"><i class="fa-brands fa-facebook-f"></i></a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span id="copy">Copyright@SmartDriver</span>
+    </div>
+
+  </footer>
+<script src="mantenimiento.js"></script>
+</body>
+</html>

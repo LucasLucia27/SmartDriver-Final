@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Driver</title>
+  <link rel="stylesheet" href="tecnología-guiada.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="img/Favicon.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header>
+    <div class="logo">
+      <img src="img/SMART_DRIVER__3_-removebg-preview.png" alt="Smart Driver">
+      <h1>SMARTDRIVER</h1>
+    </div>
+
+    <nav class="menu">
+      <a id="navInicio" href="welcome.html">INICIO</a>
+      <a id="navCatalogo" href="catalogo.html">CATÁLOGO</a>
+      <a id="navRecursos" href="Recursos.html">RECURSOS</a>
+      <a id="navContacto" href="contactos.html">CONTACTO</a>
+
+      <button id="idiomaBtnEs" class="idioma-btn">
+        <img src="img/ESP.png" alt="Español">
+      </button>
+      <button id="idiomaBtnEN" class="idioma-btn">
+        <img src="img/UK.png" alt="English">
+      </button>
+    </nav>
+  </header>
+
+  <!-- ================= AUDIO MULTIMEDIA ================= -->
+  <section class="audio-multimedia">
+    <div class="am-header">
+      <span id="tecnologiaPremium" class="am-badge">TECNOLOGÍA PREMIUM</span>
+        <div class="subtitulo">
+          <h2 id="descripcion" class="am-title">Audio Multimedia</h2>
+        </div>
+    </div>
+
+      <div class="am-cards">
+        <article class="am-card">
+          <div class="am-img-wrap">
+            <img src="img/apple cardplay.avif" alt="Apple CarPlay inalámbrico">
+            <span class="am-icon"><i class="fa-solid fa-mobile-screen"></i></span>
+          </div>
+          <h3 id="remoteConect">Apple CarPlay<sup>®</sup> inalámbrico</h3>
+          <p id="descripcionRemoteConect">¡Simplifica tu vida con una interfaz conocida! Con la compatibilidad inalámbrica de Apple CarPlay<sup>®</sup> de la Sequoia, puedes usar tu iPhone<sup>®</sup> compatible con el sistema de audio multimedia para obtener direcciones, hacer llamadas, enviar y recibir mensajes y escuchar música mientras mantienes tu concentración detrás del volante.</p>
+        </article>
+
+        <article class="am-card">
+          <div class="am-img-wrap">
+            <img src="img/audiomultimediaSEQ.avif" alt="Android Auto inalámbrico">
+            <span class="am-icon"><i class="fa-brands fa-android"></i></span>
+          </div>
+          <h3 id="wifiConnect">Android Auto<sup>™</sup> inalámbrico</h3>
+          <p id="descripcionWifiConnect">Mantente conectado en el camino. Cuando emparejas tu teléfono Android<sup>™</sup> compatible con el sistema de audio multimedia, la compatibilidad con Android Auto<sup>™</sup> te permite recibir alertas de tráfico en tiempo real, hacer y recibir llamadas telefónicas, escuchar tu música favorita y más.</p>
+        </article>
+
+        <article class="am-card">
+          <div class="am-img-wrap">
+            <img src="img/sistema JBL.jpg" alt="Sistema JBL Premium Audio">
+            <span class="am-icon"><i class="fa-solid fa-volume-high"></i></span>
+          </div>
+          <h3 id="safetyConect">Sistema JBL<sup>®</sup> Premium Audio</h3>
+          <p id="descripcionSafetyConect">Amplifica tus viajes con el sistema de sonido JBL<sup>®</sup> Premium Audio disponible de la Sequoia. Con 14 bocinas, el sistema de audio de 800 vatios está equipado con un subwoofer y amplificador que proporciona un sonido fenomenal y te hace sentir como en primera fila.</p>
+        </article>
+      </div>
+  </section>
+
+<!-- ================= CONTACTO ================= -->
+  <section class="contacto" id="contacto">
+    <span id="contactoTag" class="contacto-tag">CONTACTO</span>
+    <h2 id="contactoTitle">Estamos para ayudarte</h2>
+    <p  id="contactoDescription" class="contacto-sub">¿Tienes preguntas o deseas más información sobre nuestros vehículos y servicios?</p>
+
+    <div class="contacto-cards">
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/direccion.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-solid fa-map-location-dot"></i>
+        </div>
+        <h3 id="direccionTitle">Dirección</h3>
+        <p id="direccionDescription">Centro Supérate David FEGRJ</p>
+      </div>
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/telefono.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-solid fa-phone"></i>
+        </div>
+        <h3 id="telefonoTitle">Teléfono</h3>
+        <p>6906-6728</p>
+      </div>
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/correo.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-regular fa-envelope"></i>
+        </div>
+        <h3 id="correoTitle">Correo</h3>
+        <p id="correoDescription">Smart.Driver2027@outlook.com</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+
+      <div class="footer-col footer-brand">
+        <img src="img/SMART_DRIVER__3_-removebg-preview.png" alt="Smart Driver" onerror="this.style.display='none'">
+        <div class="footer-brand-text">
+          <b>SMART<span class="accent">DRIVER</span></b>
+          <span id="footerDescription">Conduce informado, llega seguro</span>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-col footer-hours">
+        <div class="clock-icon"><i class="fa-regular fa-clock"></i></div>
+        <div>
+          <b id="horarioTitle">Lunes a Viernes</b>
+          <span>8:00 a.m. - 6:00 p.m.</span>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-col footer-social">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#" aria-label="Facebook" class="fb-circle"><i class="fa-brands fa-facebook-f"></i></a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span id="copy">Copyright@SmartDriver</span>
+    </div>
+
+  </footer>
+
+
+<script src="multimedia.js"></script>
+</body>
+</html>

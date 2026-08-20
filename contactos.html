@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Driver</title>
+  <link rel="stylesheet" href="contactos.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="img/Favicon.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+ 
+  <!-- ================= HEADER ================= -->
+  <header>
+    <div class="logo">
+      <img src="img/SMART_DRIVER__3_-removebg-preview.png" alt="Smart Driver">
+      <h1>SMARTDRIVER</h1>
+    </div>
+ 
+    <nav class="menu">
+      <a id="navInicio" href="welcome.html">INICIO</a>
+      <a id="navCatalogo" href="catalogo.html">CATÁLOGO</a>
+      <a id="navRecursos" href="Recursos.html">RECURSOS</a>
+      <a id="navContacto" href="#contacto">CONTACTO</a>
+ 
+      <button id="idiomaBtnEs" class="idioma-btn">
+        <img src="img/ESP.png" alt="Español">
+      </button>
+      <button id="idiomaBtnEN" class="idioma-btn">
+        <img src="img/UK.png" alt="English">
+      </button>
+    </nav>
+  </header>
+ 
+  <!-- ================= CONTACTO ================= -->
+  <section id="contacto" class="contacto">
+ 
+    <div class="contacto-banner">
+      <div class="contacto-texto">
+        <h2 id="titulo-contacto">CONTACTO</h2>
+        <h3 id="subtitulo-contacto">Estamos para ayudarte</h3>
+        <p id="descripcion-contacto">¿Tienes dudas o deseas comunicarte con nosotros?</p>
+      </div>
+      <div class="contacto-imagen">
+        <img src="img/SMARTDRIVER contacto.png" alt="Interior del vehículo">
+      </div>
+    </div>
+ 
+    <div class="contacto-tarjetas">
+ 
+      <div class="tarjeta-contacto">
+        <div class="icono-circulo">
+          <i class="fa-solid fa-phone"></i>
+        </div>
+        <h4>Teléfono Movil</h4>
+        <p class="dato-destacado">6666-6666</p>
+        <p id="horario-contacto">Lunes a Viernes<br>8:00 am - 6:00 pm</p>
+      </div>
+ 
+      <div class="tarjeta-contacto">
+        <div class="icono-circulo">
+          <i class="fa-solid fa-envelope"></i>
+        </div>
+        <h4 id="titulo-correo">Correo Electrónico</h4>
+        <p id="correo-contacto" class="dato-destacado">Smart.Driver@outlook.com</p>
+        <p id="descripcion-correo">Respondemos en menos de 24 horas</p>
+      </div>
+ 
+      <div class="tarjeta-contacto">
+        <div class="icono-circulo">
+          <i class="fa-solid fa-location-dot"></i>
+        </div>
+        <h4 id="titulo-oficina">Oficina Principal</h4>
+        <p id="nombre-oficina" class="dato-destacado">Centro Supérate David FEGRJ</p>
+        <p id="ubicacion-oficina">Paseo del Estudiante</p>
+      </div>
+ 
+    </div><!-- cierra contacto-tarjetas -->
+ 
+    <div class="contacto-inferior">
+ 
+      <form class="formulario-contacto" id="form-contacto">
+        <h3 id="titulo-formulario">ENVÍANOS UN MENSAJE</h3>
+ 
+        <div class="campo">
+          <label id="nombrecompleto" for="nombre">Nombre Completo</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre completo">
+        </div>
+ 
+        <div class="campo">
+          <label id="correo-electronico" for="correo">Correo Electrónico</label>
+          <input type="email" id="correo" name="correo" placeholder="Escribe tu correo electrónico">
+        </div>
+ 
+        <div class="fila-doble">
+          <div class="campo">
+            <label id="asunto-label" for="asunto">Asunto</label>
+            <select id="asunto" name="asunto">
+              <option id="asunto-opcion-vacio" value="" selected>Selecciona un asunto</option>
+              <option id="asunto-opcion-ventas" value="ventas">Ventas</option>
+              <option id="asunto-opcion-soporte" value="soporte">Soporte</option>
+              <option id="asunto-opcion-otro" value="otro">Otro</option>
+            </select>
+          </div>
+ 
+          <div class="campo">
+            <label id="telefono-label" for="telefono">Teléfono (opcional)</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="Tu número de teléfono">
+          </div>
+        </div>
+      </form>
+ 
+      <div class="contacto-lateral">
+        <div class="redes-sociales">
+          <h3 id="titulo-redes-sociales">SÍGUENOS EN NUESTRAS REDES</h3>
+          <div class="redes-iconos">
+            <a href="#" class="red-social" aria-label="Facebook">
+              <i class="fa-brands fa-facebook"></i>
+              <span>Facebook</span>
+            </a>
+            <a href="#" class="red-social" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+              <span>Instagram</span>
+            </a>
+            <a href="#" class="red-social" aria-label="TikTok">
+              <i class="fa-brands fa-tiktok"></i>
+              <span>TikTok</span>
+            </a>
+            <a href="#" class="red-social" aria-label="YouTube">
+              <i class="fa-brands fa-youtube"></i>
+              <span>YouTube</span>
+            </a>
+          </div>
+        </div>
+ 
+        <div class="mascota-contacto">
+          <img src="img/SMARTDRIVER WILLY.png" alt="Mascota Smart Driver">
+        </div>
+      </div>
+ 
+    </div><!-- cierra contacto-inferior -->
+ 
+    <div class="contacto-mensaje-ubicacion">
+ 
+      <div class="mensaje-contacto">
+        <h3 id="titulo-mensaje">Mensaje</h3>
+        <div class="campo">
+          <textarea id="mensaje" name="mensaje" form="form-contacto" placeholder="Escribe tu mensaje aquí..." rows="6"></textarea>
+        </div>
+ 
+        <button type="submit" form="form-contacto" class="btn-enviar">
+          <i class="fa-regular fa-paper-plane"></i>
+          Enviar mensaje
+        </button>
+ 
+        <p id="nota-privacidad" class="nota-privacidad">
+          <i class="fa-solid fa-lock"></i>
+          Tu información es confidencial y solo será utilizada para ayudarte.
+        </p>
+      </div>
+ 
+      <div class="ubicacion-contacto">
+        <h3 id="titulo-ubicacion">NUESTRA UBICACIÓN</h3>
+        <div class="ubicacion-imagen">
+          <img src="img/centro superate.png" alt="Nuestra ubicación">
+        </div>
+      </div>
+ 
+    </div><!-- cierra contacto-mensaje-ubicacion -->
+ 
+    <div class="faq-seccion">
+ 
+      <div class="faq-preguntas">
+        <h2 id="titulo-faq">PREGUNTAS FRECUENTES</h2>
+ 
+        <div class="faq-item">
+          <button class="faq-pregunta">
+            <div class="faq-icono-circulo">
+              <i class="fa-solid fa-question"></i>
+            </div>
+            <div class="faq-texto">
+              <h4 id="faq-pregunta-1">¿Cómo puedo encontrar talleres cerca de mí?</h4>
+              <p id="faq-respuesta-1">Utiliza nuestra sección de Servicios para encontrar talleres cercanos a tu ubicación.</p>
+            </div>
+            <span class="faq-toggle"><i class="fa-solid fa-plus"></i></span>
+          </button>
+        </div>
+ 
+        <div class="faq-item">
+          <button class="faq-pregunta">
+            <div class="faq-icono-circulo">
+              <i class="fa-solid fa-question"></i>
+            </div>
+            <div class="faq-texto">
+              <h4 id="faq-pregunta-2">¿Cómo puedo comunicarme con atención al cliente?</h4>
+              <p id="faq-respuesta-2">Puedes contactarnos por teléfono, correo electrónico, WhatsApp o mediante el formulario de contacto de nuestra página web.</p>
+            </div>
+            <span class="faq-toggle"><i class="fa-solid fa-plus"></i></span>
+          </button>
+        </div>
+ 
+        <div class="faq-item">
+          <button class="faq-pregunta">
+            <div class="faq-icono-circulo">
+              <i class="fa-solid fa-question"></i>
+            </div>
+            <div class="faq-texto">
+              <h4 id="faq-pregunta-3">¿Cómo puedo reparar una llanta?</h4>
+              <p id="faq-respuesta-3">Puedes buscar en algunos de nuestros servicios de información.</p>
+            </div>
+            <span class="faq-toggle"><i class="fa-solid fa-plus"></i></span>
+          </button>
+        </div>
+      </div>
+ 
+      <div class="ayuda-inmediata">
+        <h3 id="titulo-ayuda-inmediata">¿Necesitas ayuda inmediata?</h3>
+        <p id="descripcion-ayuda-inmediata">Nuestro equipo esta listo para ayudarte a resolver tus consultas.</p>
+ 
+        <div class="ayuda-icono">
+          <i class="fa-solid fa-headset"></i>
+        </div>
+ 
+        <button id="btn-chat" class="btn-chat">
+          <i class="fa-regular fa-comment-dots"></i>
+          Iniciar chat en vivo
+        </button>
+      </div>
+ 
+    </div><!-- cierra faq-seccion -->
+ 
+  </section><!-- cierra section#contacto -->
+ 
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="contactos (1).js"></script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Catalogo.css">
+    <link rel="icon" type="image/png" href="img/Favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Catálogo</title>
+</head>
+<body>
+    <!-- ENCABEZADO -->
+
+    <header>
+        <div class="logo">
+            <img src="img/SMART_DRIVER__3_-removebg-preview.png" alt="Smart Driver">
+            <h1 id="titulo-catalogo">SMARTDRIVER</h1>
+        </div>
+
+        <nav class="menu">
+            <a id="navInicio" href="welcome.html" class="page-link">INICIO</a>
+            <a id="navCatalogo" href="#" class="page-link">CATÁLOGO</a>
+            <a id="navRecursos" href="Recursos.html" class="page-link">RECURSOS</a>
+            <a id="navContacto" href="contactos.html" class="page-link">CONTACTO</a>
+            <button id="idiomaBtnEs" class="idioma-btn">
+                <img src="img/ESP.png" alt="Español">
+            </button>
+            <button id="idiomaBtnEN" class="idioma-btn">
+                <img src="img/UK.png" alt="English">
+            </button>
+        </nav>
+    </header>
+    
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="catalogo">
+        <h2 id="Exploralosvehículos" class="titulo-catalogo">Explora los Vehículos</h2>
+
+        <div class="categorias">
+            <a id="autosEléctricos" href="catalogoelectricos.html">Autos Eléctricos</a>
+            <a id="AutosDeportivos" href="catalogodeportivo.html">Autos Deportivos</a>
+            <a id="Camionetas" href="#" class="seleccionado">Camionetas</a>
+        </div>
+
+        <div class="linea"></div>
+
+        <section class="tarjetas">
+            <article class="tarjeta">
+                <img src="img/landi-cruiser.png" alt="Land Cruiser">
+                <div class="info">
+                    <span class="anio">2027</span>
+                    <h3 id="Landi-cruiser">Land Cruiser</h3>
+                    <p id="Hecha">Hecha con el espíritu de la original y diseñada con el propósito del presente.</p>
+                    <span class="precio">$57,880</span>
+                    <small>MSRP inicial</small>
+                    <div class="botones">
+                        <a id="Explorar" href="#" class="btn">Explorar</a>
+                        
+                    </div>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <img src="img/sequoia.jpeg" alt="Sequoia">
+                <div class="info">
+                    <span class="anio">2026</span>
+                    <h3>Sequoia</h3>
+                    <p id="Equipada">Equipada y capacitada para dominar.</p>
+                    <span class="Precio">$65,025</span>
+                    <small>MSRP inicial</small>
+                    <div class="botones">
+                        <a id="Explora" href="explorar.html" class="btn">Explorar ></a>
+                      
+                    </div>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <img src="img/tundra.jpg" alt="Toyota tundra Tundra">
+                <div class="info">
+                    <span class="anio">2027</span>
+                    <h3 id="Toyota-tundra">Tundra</h3>
+                    <p id="Hecha2">Potentemente equipada para todos tus días</p>
+                    <span class="precio">$41,260</span>
+                    <small>MSRP inicial</small>
+                    <div class="botones">
+                        <a id="Explorar2" href="#" class="btn">Explorar</a>
+                        
+                    </div>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <img src="img/RAV4.jpg" alt="RAV4">
+                <div class="info">
+                    <span class="anio">2026</span>
+                    <h3>RAV4</h3>
+                    <p id="Equipada2">una SUV cómoda, segura y eficiente, ideal para la ciudad y los viajes gracias a su espacio y versatilidad.</p>
+                    <span class="Precio">$31,900</span>
+                    <small>MSRP inicial</small>
+                    <div class="botones">
+                        <a id="Explora2" href="#" class="btn">Explorar ></a>
+                        
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        </main>
+
+        <!-- ================= CONTACTO ================= -->
+  <section class="contacto" id="contacto">
+    <span id="contactoTag" class="contacto-tag">CONTACTO</span>
+    <h2 id="contactoTitle">Estamos para ayudarte</h2>
+    <p  id="contactoDescription" class="contacto-sub">¿Tienes preguntas o deseas más información sobre nuestros vehículos y servicios?</p>
+
+    <div class="contacto-cards">
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/direccion.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-solid fa-map-location-dot"></i>
+        </div>
+        <h3 id="direccionTitle">Dirección</h3>
+        <p id="direccionDescription">Centro Supérate David FEGRJ</p>
+      </div>
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/telefono.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-solid fa-phone"></i>
+        </div>
+        <h3 id="telefonoTitle">Teléfono</h3>
+        <p>6906-6728</p>
+      </div>
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/correo.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-regular fa-envelope"></i>
+        </div>
+        <h3 id="correoTitle">Correo</h3>
+        <p id="correoDescription">Smart.Driver2027@outlook.com</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+
+      <div class="footer-col footer-brand">
+        <img src="img/SMART_DRIVER__3_-removebg-preview.png" alt="Smart Driver" onerror="this.style.display='none'">
+        <div class="footer-brand-text">
+          <b>SMART<span class="accent">DRIVER</span></b>
+          <span id="footerDescription">Conduce informado, llega seguro</span>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-col footer-hours">
+        <div class="clock-icon"><i class="fa-regular fa-clock"></i></div>
+        <div>
+          <b id="horarioTitle">Lunes a Viernes</b>
+          <span>8:00 a.m. - 6:00 p.m.</span>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-col footer-social">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#" aria-label="Facebook" class="fb-circle"><i class="fa-brands fa-facebook-f"></i></a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span id="copy">Copyright@SmartDriver</span>
+    </div>
+
+  </footer>
+    
+
+    <div class="transition-overlay"></div>
+    <script src="Catalogo.js"></script>
+</body>
+</html>

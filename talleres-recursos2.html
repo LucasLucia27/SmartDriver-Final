@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Driver</title>
+  <link rel="stylesheet" href="talleres-recursos2.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="img/Favicon.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- ===================== -->
+    <!-- ENCABEZADO (HEADER) -->
+    <!-- Contiene el logo y el menú de navegación -->
+    <!-- ===================== -->
+
+    <header>
+    <nav>
+
+        <div class="logo">
+            <img src="img/SMART_DRIVER__3_-removebg-preview.png" alt="Logo">
+            <h2>SMARTDRIVER</h2>
+        </div>
+
+        <div class="menu">
+
+            <a id="navInicio" href="welcome.html">INICIO</a>
+            <a id="navCatalogo" href="catalogo.html">CATÁLOGO</a>
+            <a id="navRecursos" href="Recursos.html" class="activo">RECURSOS</a>
+            <a id="navContacto" href="contactos.html">CONTACTO</a>
+
+            <button id="idiomaBtnEs" class="idioma-btn">
+                <img src="img/ESP.png" alt="Español">
+            </button>
+
+            <button id="idiomaBtnEN" class="idioma-btn">
+                <img src="img/UK.png" alt="English">
+            </button>
+
+        </div>
+
+    </nav>
+</header>
+
+    <!-- ===================== -->
+    <!-- BANNER PRINCIPAL -->
+    <!-- Imagen con el título de la página -->
+    <!-- ===================== -->
+
+ <section class="banner-talleres">
+
+    <div class="banner-overlay"></div>
+
+    <div class="banner-contenido">
+
+        <div class="banner-info">
+
+            <div class="icono">
+                <img src="img/tallerrecurso.png" alt="Talleres">
+            </div>
+
+            <div class="texto">
+                <h1 id="tituloTalleres">TALLERES EN PANAMÁ</h1>
+                <p id="descripcion">Encuentra talleres confiables cerca de ti.</p>
+            </div>
+
+        </div>
+
+        <div class="banner-img">
+            <img src="img/talleres mecanico.jpg" alt="Talleres">
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- ===================== -->
+    <!-- BARRA DE BÚSQUEDA -->
+    <!-- Ubicación + buscador + botón de ubicación -->
+    <!-- ===================== -->
+
+    <section class="busqueda">
+
+        <button id="ubicacion" class="ubicacion">
+
+             Ciudad de David, Chiriquí
+
+        </button>
+
+        <div class="search">
+    <input id="busqueda" type="text" placeholder="Buscar por nombre o por dirección" autocomplete="off">
+    <ul id="sugerencias" class="lista-sugerencias"></ul>
+    <button id="btnBuscar" type="button" aria-label="Buscar">
+    <i class="fa-solid fa-magnifying-glass"></i>
+</button>
+</div>
+
+        <button id="miUbicacion" class="miubicacion">
+
+            MI UBICACIÓN
+
+        </button>
+
+    </section>
+
+    <div id="resultadoBusqueda" class="resultado-busqueda"></div>
+
+    <!-- ===================== -->
+    <!-- CONTENIDO PRINCIPAL -->
+    <!-- Filtros y mapa -->
+    <!-- ===================== -->
+
+    <section class="contenedor">
+
+       
+        <aside class="filtros">
+
+            <h2 id="tituloServicios">Servicios</h2>
+
+            <label id="mecanicageneral"><input type="checkbox"> Mecánica General</label>
+
+            <label id="electromecanica"><input type="checkbox"> Electromecanica</label>
+
+            <label id="enderezadoypintura"><input type="checkbox"> Enderezado y pintura</label>
+
+            <label id="transmision"><input type="checkbox"> Transmisión</label>
+
+            <h2 id="tituloHorario">Horario de Atención</h2>
+
+            <label id="abiertoahora"><input type="checkbox"> Abierto ahora</label>
+
+            <label id="veinticuatrohoras"><input type="checkbox"> 24 Horas</label>
+
+        </aside>
+
+
+        <div class="mapa">
+            <div id="map"></div>
+        </div>
+
+    </section>
+
+    <!-- ===================== -->
+<!-- LISTA DE TALLERES -->
+<!-- ===================== -->
+
+<section class="lista-talleres">
+
+    <!-- Filtros -->
+    <aside class="filtro-calificacion">
+
+        <h2 id="tituloCalificacion">Calificación Mínima</h2>
+
+        <label id="calificacion5"><input type="checkbox" class="rating-filter" value="5"><span>★★★★★</span></label>
+
+        <label id="calificacion4"><input type="checkbox" class="rating-filter" value="4"><span>★★★★</span></label>
+
+        <label id="calificacion3"><input type="checkbox" class="rating-filter" value="3"><span>★★★</span></label>
+
+        <label id="calificacion2"><input type="checkbox" class="rating-filter" value="2"><span>★★</span></label>
+
+        <label id="calificacion1"><input type="checkbox" class="rating-filter" value="1"><span>★</span></label>
+
+        <button id="limpiarFiltros">
+            Limpiar Filtros
+        </button>
+
+    </aside>
+
+
+    <!-- Tarjetas -->
+
+    <div class="talleres">
+
+        <!-- Taller 1 -->
+
+        <div class="card-taller" data-rating="4.4" data-nombre="Taller Robinson" data-tipo="Mecánica General">
+
+            <img src="img/Taller robinson.png" alt="taller1">
+
+            <div class="info">
+
+                <h2>Taller Robinson</h2>
+
+                <div class="rating">
+
+                    <span>(4.4)</span>
+
+                    <span class="estrellas">★★★★☆</span>
+
+                    <span>(503)</span>
+
+                </div>
+
+                <p>Taller de revisión de automóviles</p>
+
+                <p>Av. 2a Oeste, David, Provincia de Chiriquí</p>
+
+                <h3>Abierto las 24 horas</h3>
+
+            </div>
+
+        </div>
+
+
+        <!-- Taller 2 -->
+
+        <div class="card-taller" data-rating="4.7" data-nombre="Alineamiento Automotriz" data-tipo="Mecánica General,Electromecánica">
+
+            <img src="img/Alineamiento Automotrizz talleres.png" alt="taller2">
+
+            <div class="info">
+
+                <h2>Alineamiento Automotriz</h2>
+
+                <div class="rating">
+
+                    <span>(4.7)</span>
+
+                    <span class="estrellas">★★★★☆</span>
+
+                    <span>(87)</span>
+
+                </div>
+
+                <p>Taller de revisión de automóviles</p>
+
+                <p>David, Provincia de Chiriquí</p>
+
+                <h3>Abierto • Cierra a las 5PM</h3>
+
+            </div>
+
+        </div>
+
+        <!-- Taller 3 -->
+
+        <div class="card-taller" data-rating="4.2" data-nombre="Auto Paint David" data-tipo="Enderezado y pintura">
+
+            <img src="img/auto paint.png" alt="taller3">
+
+            <div class="info">
+
+                <h2>Auto Paint David</h2>
+
+                <div class="rating">
+
+                    <span>(4.2)</span>
+
+                    <span class="estrellas">★★★★☆</span>
+
+                    <span>(46)</span>
+
+                </div>
+
+                <p>Enderezado y pintura automotriz</p>
+
+                <p> Calle G Sur y, Av. 5a Este, David</p>
+
+                <h3>Abierto • Cierra a las 6PM</h3>
+
+            </div>
+
+        </div>
+
+        <!-- Taller 4 -->
+
+        <div class="card-taller" data-rating="4.5" data-nombre="Transmisiones Chiriquí" data-tipo="Transmisión">
+
+            <img src="img/transmisiones chiriquí.png" alt="taller4">
+
+            <div class="info">
+
+                <h2>Transmisiones Chiriquí</h2>
+
+                <div class="rating">
+
+                    <span>(4.5)</span>
+
+                    <span class="estrellas">★★★★☆</span>
+
+                    <span>(112)</span>
+
+                </div>
+
+                <p>Especialistas en transmisión automática y manual</p>
+
+                <p>Carr. Panamericana, David, Provincia de Chiriquí</p>
+
+                <h3>Abierto • Cierra a las 5PM</h3>
+
+            </div>
+
+        </div>
+
+        <!-- Taller 5 -->
+
+        <div class="card-taller" data-rating="4.3" data-nombre="Electromecánica Díaz" data-tipo="Electromecánica">
+
+            <img src="img/talleres mecanico.jpg" alt="taller5">
+
+            <div class="info">
+
+                <h2>Electromecánica Díaz</h2>
+
+                <div class="rating">
+
+                    <span>(4.3)</span>
+
+                    <span class="estrellas">★★★★☆</span>
+
+                    <span>(68)</span>
+
+                </div>
+
+                <p>Diagnóstico y reparación electromecánica</p>
+
+                <p>David, Provincia de Chiriquí</p>
+
+                <h3>Abierto • Cierra a las 6PM</h3>
+
+            </div>
+
+        </div>
+
+        <!-- Taller 6 -->
+
+        <div class="card-taller" data-rating="4.1" data-nombre="autoservicios Marconela" data-tipo="Mecanica General,Electromecanica,Enderezado y pintura,Transmision">
+
+            <img src="img/marconela.png" alt="taller6">
+
+            <div class="info">
+
+                <h2>Autoservicios Marconela</h2>
+
+                <div class="rating">
+
+                    <span>(4.1)</span>
+
+                    <span class="estrellas">★★★★☆</span>
+
+                    <span>(39)</span>
+
+                </div>
+
+                <p>Taller integral de servicios automotrices</p>
+
+                <p>C. F Sur, David, Provincia de Chiriquí</p>
+
+                <h3>Abierto las 24 horas</h3>
+
+            </div>
+
+        </div>
+
+        <!-- Taller 7 -->
+
+        <div class="card-taller" data-rating="4.6" data-nombre="Excel automotriz" data-tipo="Mecanica General,Enderezado y pintura,Transmision">
+
+            <img src="img/excel auto.jpg" alt="taller7">
+
+            <div class="info">
+
+                <h2>Excel Automotriz</h2>
+
+                <div class="rating">
+
+                    <span>(4.6)</span>
+
+                    <span class="estrellas">★★★★★</span>
+
+                    <span>(95)</span>
+
+                </div>
+
+                <p>Servicio automotriz general</p>
+
+                <p>C. F Sur 507, David, Provincia de Chiriquí</p>
+
+                <h3>Abierto • Cierra a las 5PM</h3>
+
+            </div>
+
+        </div>
+
+        <!-- Taller 8 -->
+
+        <div class="card-taller" data-rating="4.8" data-nombre="Motores japoneses, Chiriquí" data-tipo="Mecánica General,Electromecánica,Transmisión,Enderezado y pintura">
+
+            <img src="img/motores japoneses.png" alt="taller8">
+
+            <div class="info">
+
+                <h2>Motores Japoneses, Chiriquí</h2>
+
+                <div class="rating">
+
+                    <span>(4.8)</span>
+
+                    <span class="estrellas">★★★★★</span>
+
+                    <span>(201)</span>
+
+                </div>
+
+                <p>Especialistas en motores de vehículos japoneses</p>
+
+                <p>CHPG+5CJ, David, Provincia de Chiriquí</p>
+
+                <h3>Abierto • Cierra a las 6PM</h3>
+
+            </div>
+
+        </div>
+
+        <!-- Taller 9 -->
+
+        <div class="card-taller" data-rating="4.0" data-nombre="Taller Riquinsa" data-tipo="Mecánica General,Enderezado y pintura">
+
+            <img src="img/taller riquinsa.png" alt="taller9">
+
+            <div class="info">
+
+                <h2>Taller Riquinsa</h2>
+
+                <div class="rating">
+
+                    <span>(4.0)</span>
+
+                    <span class="estrellas">★★★★☆</span>
+
+                    <span>(28)</span>
+
+                </div>
+
+                <p>Mecánica general y enderezado</p>
+
+                <p>E Nte. 288-8, David, Provincia de Chiriquí</p>
+
+                <h3>Abierto • Cierra a las 5PM</h3>
+
+            </div>
+
+        </div>
+
+        <!-- Taller 10 -->
+
+        <div class="card-taller" data-rating="4.4" data-nombre="Taller HiG" data-tipo="Electromecánica,Mecanica General,Transmision">
+
+            <img src="img/taller hig.png" alt="taller10">
+
+            <div class="info">
+
+                <h2>Taller HiG</h2>
+
+                <div class="rating">
+
+                    <span>(4.4)</span>
+
+                    <span class="estrellas">★★★★☆</span>
+
+                    <span>(77)</span>
+
+                </div>
+
+                <p>Servicio electromecánico y transmisión</p>
+
+                <p>CHM8+CG8, Chiriquí, Provincia de Chiriquí</p>
+
+                <h3>Abierto • Cierra a las 6PM</h3>
+
+            </div>
+
+        </div>
+
+        <!-- Taller 11 -->
+
+        <div class="card-taller" data-rating="4.9" data-nombre="Taller Ricardo Perez" data-tipo="Mecánica General,Electromecánica,Enderezado y pintura,Transmisión">
+
+            <img src="img/ricardo perez.jpg" alt="taller11">
+
+            <div class="info">
+
+                <h2>Taller Ricardo Perez</h2>
+
+                <div class="rating">
+
+                    <span>(4.9)</span>
+
+                    <span class="estrellas">★★★★★</span>
+
+                    <span>(156)</span>
+
+                </div>
+
+                <p>Taller integral con más de 15 años de experiencia</p>
+
+                <p>Vía Boquete, David, Provincia de Chiriquí</p>
+
+                <h3>Abierto las 24 horas</h3>
+
+            </div>
+
+        </div>
+
+        <!-- Taller 12 -->
+
+        <div class="card-taller" data-rating="4.3" data-nombre="Auto Centro Chiriquí" data-tipo="Mecánica General,Transmisión">
+
+            <img src="img/auto centro.jpg" alt="taller12">
+
+            <div class="info">
+
+                <h2>Auto Centro Chiriquí</h2>
+
+                <div class="rating">
+
+                    <span>(4.3)</span>
+
+                    <span class="estrellas">★★★★☆</span>
+
+                    <span>(64)</span>
+
+                </div>
+
+                <p>Mecánica general y transmisión</p>
+
+                <p>Frente a la, Sector dos Ríos. Av. Interamericana, Carr. Panamericana, David</p>
+
+                <h3>Abierto • Cierra a las 5PM</h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CONTACTO ================= -->
+  <section class="contacto" id="contacto">
+    <span id="contactoTag" class="contacto-tag">CONTACTO</span>
+    <h2 id="contactoTitle">Estamos para ayudarte</h2>
+    <p  id="contactoDescription" class="contacto-sub">¿Tienes preguntas o deseas más información sobre nuestros vehículos y servicios?</p>
+
+    <div class="contacto-cards">
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/direccion.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-solid fa-map-location-dot"></i>
+        </div>
+        <h3 id="direccionTitle">Dirección</h3>
+        <p id="direccionDescription">Centro Supérate David FEGRJ</p>
+      </div>
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/telefono.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-solid fa-phone"></i>
+        </div>
+        <h3 id="telefonoTitle">Teléfono</h3>
+        <p>6906-6728</p>
+      </div>
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/correo.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-regular fa-envelope"></i>
+        </div>
+        <h3 id="correoTitle">Correo</h3>
+        <p id="correoDescription">Smart.Driver2027@outlook.com</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+
+      <div class="footer-col footer-brand">
+        <img src="img/SMART_DRIVER__3_-removebg-preview.png" alt="Smart Driver" onerror="this.style.display='none'">
+        <div class="footer-brand-text">
+          <b>SMART<span class="accent">DRIVER</span></b>
+          <span id="footerDescription">Conduce informado, llega seguro</span>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-col footer-hours">
+        <div class="clock-icon"><i class="fa-regular fa-clock"></i></div>
+        <div>
+          <b id="horarioTitle">Lunes a Viernes</b>
+          <span>8:00 a.m. - 6:00 p.m.</span>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-col footer-social">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#" aria-label="Facebook" class="fb-circle"><i class="fa-brands fa-facebook-f"></i></a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span id="copy">Copyright@SmartDriver</span>
+    </div>
+
+  </footer>
+  
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="talleres-recursos2.js"></script>
+
+</body>
+
+</html>

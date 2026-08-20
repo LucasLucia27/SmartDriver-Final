@@ -1,0 +1,1329 @@
+/* =========================================================
+   SMART DRIVER
+   MANTENIMIENTO
+   mantenimiento.css
+========================================================= */
+
+
+/* =========================================================
+   1. VARIABLES
+========================================================= */
+
+:root {
+
+    --navy: #08285b;
+    --navy-dark: #061b42;
+
+    --blue: #2160c5;
+    --blue-light: #5c9cff;
+
+    --background: #eef0fb;
+
+    --white: #ffffff;
+
+    --text: #0b2856;
+    --text-light: #263954;
+
+    --border: #d5d9ec;
+
+}
+
+
+/* =====================================
+   CONFIGURACIÓN GENERAL
+===================================== */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: sans-serif;
+    background: #f4f4f4;
+    overflow-x: hidden;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+header{
+    background-color: #062255;
+
+    padding: 0 35px;
+    height: 78px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* NAV: reparte logo a la izquierda y menu a la derecha */
+nav{
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img{
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.logo h2{
+    color: white;
+    font-family: sans-serif;
+    font-size: 1.4rem;
+    letter-spacing: 2px;
+}
+
+a{
+    font-weight: 700;
+}
+
+.menu{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: rgba(255,255,255,.65);
+    font-family: sans-serif;
+    transition: .3s ease;
+}
+.menu a:hover{
+    color: white;
+}
+
+.menu a.activo{
+    color: white;
+}
+
+
+/* boton de cambio de idioma*/
+.idioma-btn{
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-left: 15px;
+}
+
+.idioma-btn img{
+    width: 25px;
+    height: 20px;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+
+/* =========================================================
+   6. HERO / BANNER
+========================================================= */
+
+.hero-mantenimiento {
+
+    width: 100%;
+
+    height: 208px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background-color: #050d4d;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(3, 11, 74, 0.98) 0%,
+            rgba(3, 11, 74, 0.90) 30%,
+            rgba(3, 11, 74, 0.20) 58%,
+            rgba(3, 11, 74, 0.05) 100%
+        ),
+        url("img/bannermantenimieno.png");
+
+    background-position: center;
+
+    background-size: cover;
+
+    background-repeat: no-repeat;
+}
+
+
+/* =========================================================
+   7. CONTENIDO DEL HERO
+========================================================= */
+
+.hero-contenido {
+
+    width: 100%;
+
+    height: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    padding-left: 25px;
+}
+
+
+/* =========================================================
+   8. ICONO DEL HERO
+========================================================= */
+
+.hero-icono {
+
+    width: 95px;
+
+    min-width: 95px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+
+.hero-icono i {
+
+    color: white;
+
+    font-size: 68px;
+}
+
+
+/* =========================================================
+   9. TEXTO DEL HERO
+========================================================= */
+
+.hero-texto {
+
+    margin-left: 20px;
+}
+
+
+.hero-texto h1 {
+
+    color: white;
+
+    font-size: 36px;
+
+    line-height: 1.25;
+
+    font-weight: 700;
+
+    margin-bottom: 12px;
+}
+
+
+.hero-texto h1 span {
+
+    display: block;
+
+    color: var(--blue-light);
+}
+
+
+.hero-texto p {
+
+    color: white;
+
+    font-size: 17px;
+
+    line-height: 1.45;
+
+    font-weight: 400;
+}
+
+
+/* =========================================================
+   10. CONTENIDO PRINCIPAL
+========================================================= */
+
+.contenido-mantenimiento {
+
+    width: 100%;
+
+    min-height: 500px;
+
+    padding: 22px 25px 60px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f7f8ff 0%,
+            #e7eaff 100%
+        );
+}
+
+
+/* =========================================================
+   11. GRID DE TARJETAS
+========================================================= */
+
+.tarjetas-mantenimiento {
+
+    width: 100%;
+
+    max-width: 1400px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 44px;
+}
+
+
+/* =========================================================
+   12. TARJETAS
+========================================================= */
+
+.tarjeta {
+
+    min-height: 360px;
+
+    background: var(--white);
+
+    border-radius: 15px;
+
+    padding: 20px 30px 30px;
+
+    text-align: center;
+
+    box-shadow:
+        7px 8px 12px rgba(0,0,0,0.20);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+}
+
+
+.tarjeta:hover {
+
+    transform: translateY(-7px);
+
+    box-shadow:
+        9px 14px 22px rgba(0,0,0,0.24);
+}
+
+
+/* =========================================================
+   13. ICONOS DE LAS TARJETAS
+========================================================= */
+
+.tarjeta-icono {
+
+    width: 70px;
+
+    height: 70px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin: 0 auto 12px;
+}
+
+
+.tarjeta-icono i {
+
+    color: var(--blue);
+
+    font-size: 68px;
+}
+
+/* Íconos como imagen: tamaño fijo para que no tapen el título */
+.tarjeta-icono img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: contain;
+}
+
+
+/* =========================================================
+   14. TÍTULOS
+========================================================= */
+
+.tarjeta h2 {
+
+    color: var(--text);
+
+    font-size: 26px;
+
+    line-height: 1.3;
+
+    font-weight: 700;
+
+    margin-bottom: 14px;
+}
+
+
+/* =========================================================
+   15. DESCRIPCIÓN
+========================================================= */
+
+.tarjeta p {
+
+    color: var(--text-light);
+
+    font-size: 17px;
+
+    line-height: 1.55;
+
+    max-width: 270px;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================================================
+   16. BOTÓN
+========================================================= */
+
+.boton {
+
+    margin-top: auto;
+
+    padding: 10px 25px;
+
+    border-radius: 7px;
+
+    background: var(--blue);
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    transition: all 0.25s ease;
+}
+
+
+.boton:hover {
+
+    background: var(--navy);
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 5px 12px rgba(33,96,197,0.35);
+}
+
+
+/* =========================================================
+   17. FOOTER
+========================================================= */
+
+.footer {
+
+    width: 100%;
+
+    background: var(--navy);
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
+    font-size: 13px;
+}
+
+/* ==========================================================
+   CONTENEDOR
+========================================================== */
+
+.contenedor{
+    max-width:1260px;
+    margin:auto;
+    padding:28px 18px 60px;
+}
+
+/* ==========================================================
+   TITULO
+========================================================== */
+
+.titulo-seccion{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    margin-bottom:24px;
+}
+
+.icono-titulo{
+    width:58px;
+    height:58px;
+    border-radius:14px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:var(--navy);
+    font-size:2.4rem;
+}
+
+.titulo-seccion h1{
+    font-size:2.2rem;
+    color:var(--navy);
+    font-weight:800;
+}
+
+/* ==========================================================
+   GRID SUPERIOR
+========================================================== */
+
+.revision-grid{
+    display:grid;
+    grid-template-columns:1.6fr .95fr;
+    gap:24px;
+    align-items:start;
+}
+
+/* ==========================================================
+   TABLA MANTENIMIENTO
+========================================================== */
+
+.tabla-mantenimiento{
+
+    background:white;
+    border-radius:22px;
+    padding:22px;
+    box-shadow:0 10px 22px rgba(0,0,0,.15);
+
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.fila{
+
+    display:grid;
+    grid-template-columns:120px 170px 1fr;
+    gap:10px;
+
+}
+
+.icono{
+
+    background:var(--blue);
+    color:white;
+
+    border-radius:0px;
+    min-height:82px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:2.55rem;
+
+}
+
+.titulo{
+
+    border:2px solid var(--border);
+    display:flex;
+    align-items:center;
+    padding:15px;
+
+}
+
+.titulo h3{
+
+    color:var(--navy);
+    font-size:1.05rem;
+    line-height:1.3;
+    font-weight:700;
+
+}
+
+.descripcion{
+
+    border:2px solid var(--border);
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    color:#3C4456;
+
+    padding:12px;
+    font-size:.95rem;
+    line-height:1.45;
+
+}
+
+/* ==========================================================
+   PANEL ATTT
+========================================================== */
+
+.panel-attt{
+
+    background:#020B57;
+    color:white;
+
+    border-radius:22px;
+    padding:24px;
+
+    box-shadow:0 12px 24px rgba(0,0,0,.25);
+
+    position:relative;
+}
+
+.bandera{
+
+    display:flex;
+    justify-content:flex-end;
+    margin-bottom:10px;
+
+}
+
+.bandera img{
+
+    width:76px;
+    border-radius:4px;
+    border:1px solid rgba(255,255,255,.2);
+
+}
+
+.panel-attt h2{
+
+    font-size:1.55rem;
+    line-height:1.25;
+    margin-bottom:18px;
+    font-weight:700;
+
+}
+
+.panel-attt p{
+
+    line-height:1.75;
+    font-size:.98rem;
+    color:#F0F3FF;
+    text-align:justify;
+
+}
+
+.btn-attt{
+
+    margin-top:28px;
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+    text-decoration:none;
+
+    background:#1348BA;
+    color:white;
+
+    border-radius:12px;
+
+    padding:15px 18px;
+    font-weight:700;
+
+    transition:.3s;
+}
+
+.btn-attt i{
+    font-size:2rem;
+}
+
+.btn-attt:hover{
+    background:#2862E0;
+    transform:translateY(-2px);
+}
+
+/* ==========================================================
+   IMPORTANTE + PANEL WEB
+========================================================== */
+
+.importante-grid{
+
+    display:grid;
+    grid-template-columns:1.6fr .95fr;
+    gap:24px;
+    margin:34px 0;
+
+}
+
+.importante-box{
+
+    background:white;
+    padding:18px;
+    border-radius:22px;
+    box-shadow:0 10px 22px rgba(0,0,0,.14);
+
+    display:flex;
+    gap:18px;
+    align-items:flex-start;
+
+}
+
+.importante-box > div:last-child{
+
+    background:#BFD1F3;
+    border-radius:18px;
+    padding:18px;
+    flex:1;
+
+}
+
+.icono-alerta{
+
+    color:var(--navy);
+    font-size:3.8rem;
+    margin-top:10px;
+
+}
+
+.importante-box h2{
+
+    color:var(--navy);
+    font-size:2rem;
+    margin-bottom:8px;
+
+}
+
+.importante-box p{
+
+    line-height:1.7;
+    color:#364055;
+
+}
+
+/* PANEL WEB */
+
+.panel-web{
+
+    background:#020B57;
+    color:white;
+
+    border-radius:22px;
+    padding:24px;
+
+    display:flex;
+    gap:18px;
+    align-items:center;
+
+    box-shadow:0 10px 22px rgba(0,0,0,.18);
+
+}
+
+.panel-web i{
+
+    color:#3B83FF;
+    font-size:3.2rem;
+
+}
+
+.panel-web p{
+
+    line-height:1.6;
+    margin-bottom:12px;
+
+}
+
+.panel-web a{
+
+    color:#59A0FF;
+    font-size:1.2rem;
+    font-weight:700;
+    text-decoration:none;
+
+}
+
+.panel-web a:hover{
+    color:white;
+}
+
+/* ==========================================================
+   APRENDE MAS
+========================================================== */
+
+.aprende{
+
+    background:white;
+
+    border-radius:26px;
+    padding:32px;
+
+    box-shadow:0 10px 22px rgba(0,0,0,.14);
+
+}
+
+.aprende h2{
+
+    color:var(--navy);
+    font-size:2rem;
+    margin-bottom:28px;
+
+}
+
+.cards{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+
+}
+
+.card{
+
+    border:2px solid var(--border);
+
+    border-radius:22px;
+    padding:26px;
+
+    transition:.35s;
+
+    display:flex;
+    flex-direction:column;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:0 15px 24px rgba(20,50,140,.15);
+
+}
+
+.icon-card{
+
+    width:56px;
+    height:56px;
+
+    color:var(--navy);
+    font-size:3.3rem;
+    margin-bottom:18px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+}
+
+/* Íconos de las cards como imagen: tamaño fijo */
+.icon-card img{
+
+    width:100%;
+    height:100%;
+    object-fit:contain;
+
+}
+
+.bandera-card img{
+
+    width:70px;
+    height:auto;
+    border:1px solid #d5d9ec;
+
+}
+
+.card h3{
+
+    color:var(--navy);
+    font-size:1.3rem;
+    margin-bottom:16px;
+    line-height:1.35;
+
+}
+
+.card p{
+
+    color:#424A5C;
+    line-height:1.8;
+    margin-bottom:24px;
+    flex:1;
+
+}
+
+.card a{
+
+    color:#1D58D5;
+    text-decoration:none;
+    font-weight:700;
+
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+}
+
+.card a:hover{
+    color:#0036B5;
+}
+
+/* ======================================
+   SECCIÓN CONTACTO + FOOTER
+   Versión a prueba de fallos:
+   - Fuerza Poppins en TODO el bloque (no depende de que la página
+     donde lo pegues incluya a .contacto/.site-footer en su
+     "blindaje de tipografía").
+   - Usa var(--navy, #062255) y var(--accent, #1668dc) con valor de
+     respaldo, para que se vea bien aunque esta página no tenga
+     definido el :root de catalogo.css.
+===================================== */
+
+.contacto,
+.contacto *,
+.site-footer,
+.site-footer *{
+  font-family: 'Poppins', sans-serif;
+}
+
+.contacto{
+  position: relative;
+  padding: 64px 24px 86px;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+  background-color: #0a1830;
+}
+
+.contacto::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url('img/img footer.png') center / cover no-repeat;
+  z-index: 0;
+}
+
+.contacto::after{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(4,12,32,.72) 0%, rgba(4,12,32,.5) 45%, rgba(4,12,32,.82) 100%);
+  z-index: 1;
+}
+
+.contacto > *{
+  position: relative;
+  z-index: 2;
+}
+
+.contacto-tag{
+  display: inline-block;
+  color: var(--accent, #1668dc);
+  font-weight: 800;
+  font-size: .95rem;
+  letter-spacing: 1px;
+  padding-bottom: 8px;
+  border-bottom: 3px solid var(--accent, #1668dc);
+  margin-bottom: 20px;
+}
+
+.contacto h2{
+  font-weight: 800;
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.contacto-sub{
+  color: rgba(255,255,255,.75);
+  font-size: .95rem;
+  max-width: 520px;
+  margin: 0 auto 40px;
+  line-height: 1.55;
+}
+
+.contacto-cards{
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 24px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.contacto-card{
+  background: rgba(9,40,94,.55);
+  border-radius: 22px;
+  padding: 28px 26px 26px;
+  width: 240px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+
+.contacto-icon{
+  font-size: 2.6rem;
+  color: #5c7fce;
+  margin-bottom: 14px;
+}
+
+.contacto-icon img{
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+.contacto-icon i{
+  display: block;
+}
+
+.contacto-card h3{
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 7px;
+}
+
+.contacto-card h3::after{
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 34px;
+  height: 3px;
+  background: var(--accent, #1668dc);
+}
+
+.contacto-card p{
+  color: rgba(255,255,255,.78);
+  font-size: .85rem;
+  line-height: 1.5;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+.site-footer{
+  background: var(--navy, #062255);
+  color: white;
+  padding: 26px 24px;
+}
+
+.footer-inner{
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.footer-col{
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.footer-divider{
+  width: 2px;
+  align-self: stretch;
+  background: var(--accent, #1668dc);
+  min-height: 44px;
+  border-radius: 2px;
+}
+
+.footer-brand{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-brand img{
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+.footer-brand-text b{
+  display: block;
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.footer-brand-text b .accent{
+  color: var(--accent, #1668dc);
+}
+
+.footer-brand-text span{
+  display: block;
+  font-size: .75rem;
+  color: rgba(255,255,255,.65);
+}
+
+.footer-hours{
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.footer-hours .clock-icon{
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 1rem;
+}
+
+.footer-hours b{
+  display: block;
+  font-size: .85rem;
+  font-weight: 700;
+}
+
+.footer-hours span{
+  display: block;
+  font-size: .78rem;
+  color: rgba(255,255,255,.65);
+}
+
+.footer-social{
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.footer-social a{
+  color: white;
+  text-decoration: none;
+  font-size: 1.55rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: .2s ease;
+}
+
+.footer-social a:hover{
+  color: var(--accent, #1668dc);
+}
+
+.footer-social a.fb-circle{
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,.7);
+  font-size: 1.05rem;
+}
+
+.footer-social a.fb-circle:hover{
+  border-color: var(--accent, #1668dc);
+}
+
+.footer-bottom{
+  max-width: 1100px;
+  margin: 20px auto 0;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255,255,255,.15);
+  text-align: center;
+}
+
+.footer-bottom span{
+  font-size: .78rem;
+  color: rgba(255,255,255,.55);
+}
+
+/* =========================================================
+   18. TABLETS
+========================================================= */
+
+@media (max-width: 900px) {
+
+    nav {
+
+        gap: 18px;
+    }
+
+
+    .menu a {
+
+        font-size: 13px;
+    }
+
+
+    .tarjetas-mantenimiento {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 25px;
+    }
+
+
+    .hero-texto h1 {
+
+        font-size: 31px;
+    }
+
+}
+
+
+/* =========================================================
+   19. CELULARES
+========================================================= */
+
+@media (max-width: 650px) {
+
+    header {
+
+        height: auto;
+
+        min-height: 74px;
+
+        padding: 12px 18px;
+    }
+
+
+    nav {
+
+        flex-direction: column;
+
+        gap: 12px;
+    }
+
+
+    .menu {
+
+        width: 100%;
+
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+        gap: 15px;
+    }
+
+
+    .menu a {
+
+        font-size: 11px;
+    }
+
+
+    .hero-mantenimiento {
+
+        height: 250px;
+    }
+
+
+    .hero-contenido {
+
+        padding: 20px;
+    }
+
+
+    .hero-icono {
+
+        width: 65px;
+
+        min-width: 65px;
+    }
+
+
+    .hero-icono i {
+
+        font-size: 48px;
+    }
+
+
+    .hero-texto {
+
+        margin-left: 10px;
+    }
+
+
+    .hero-texto h1 {
+
+        font-size: 26px;
+    }
+
+
+    .hero-texto p {
+
+        font-size: 14px;
+    }
+
+
+    .hero-texto p br {
+
+        display: none;
+    }
+
+
+    .contenido-mantenimiento {
+
+        padding: 20px 15px 40px;
+    }
+
+
+    .tarjetas-mantenimiento {
+
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+
+    .tarjeta {
+
+        min-height: 350px;
+    }
+
+
+    .revision-grid,
+    .importante-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .cards {
+
+        grid-template-columns: 1fr;
+    }
+
+}

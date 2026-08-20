@@ -1,0 +1,693 @@
+/* =====================================
+   CONFIGURACIÓN GENERAL
+===================================== */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ 
+html{
+  scroll-behavior: smooth;
+}
+ 
+body{
+  font-family: sans-serif;
+  background: #f4f4f4;
+  overflow-x: hidden;
+}
+ 
+/* =====================================
+   HEADER
+===================================== */
+header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #062255;
+  padding: 0 35px;
+  height: 78px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+ 
+.logo{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+ 
+.logo img{
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+ 
+.logo h1{
+  color: white;
+  font-size: 1.4rem;
+  letter-spacing: 2px;
+}
+ 
+.menu{
+  display: flex;
+  gap: 35px;
+  align-items: center;
+}
+ 
+.menu a{
+  text-decoration: none;
+  color: rgba(255,255,255,.65);
+  font-weight: 700;
+  transition: .3s ease;
+}
+ 
+.menu a:hover{
+  color: white;
+}
+ 
+/* Idiomas */
+.idioma-btn{
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: 10px;
+}
+ 
+.idioma-btn img{
+  width: 25px;
+  height: 20px;
+  border-radius: 50%;
+}
+ 
+/* =====================================
+   CONTACTO
+===================================== */
+.contacto{
+  font-family: 'Poppins', sans-serif;
+}
+ 
+.contacto-banner{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #062255;
+  min-height: 320px;
+  padding: 40px 60px;
+  overflow: hidden;
+  position: relative; /* necesario para el absolute de la imagen */
+}
+ 
+.contacto-texto{
+  color: white;
+  z-index: 2;
+  max-width: 50%;
+  position: relative;
+}
+ 
+.contacto-texto h2{
+  font-size: 2.4rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+ 
+.contacto-texto h3{
+  color: #4d8dff;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+ 
+.contacto-texto p{
+  color: rgba(255,255,255,.85);
+  font-size: 1rem;
+  max-width: 380px;
+  line-height: 1.5;
+}
+ 
+.contacto-imagen{
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 58%;
+  height: 100%;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent, black 18%);
+  mask-image: linear-gradient(to right, transparent, black 18%);
+}
+ 
+ 
+.contacto-imagen img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(.65) saturate(1.2);
+}
+ 
+/* Tarjetas */
+.contacto-tarjetas{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  background: #eef1fb;
+  padding: 50px 40px;
+}
+ 
+.tarjeta-contacto{
+  background: white;
+  border-radius: 18px;
+  padding: 30px 25px;
+  width: 280px;
+  box-shadow: 0 8px 20px rgba(6,34,85,.08);
+  text-align: left;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+ 
+.tarjeta-contacto:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(6,34,85,.15);
+}
+ 
+.icono-circulo{
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #062255;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+ 
+.icono-circulo i{
+  color: white;
+  font-size: 1.3rem;
+}
+ 
+.tarjeta-contacto h4{
+  color: #062255;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+ 
+.tarjeta-contacto p{
+  color: #333;
+  font-size: .95rem;
+  line-height: 1.5;
+  margin-top: 4px;
+}
+ 
+.dato-destacado{
+  color: #4d8dff;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+ 
+/* =====================================
+   FORMULARIO + REDES + MASCOTA
+===================================== */
+.contacto-inferior{
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  background: #eef1fb;
+  padding: 0 40px 60px;
+  flex-wrap: wrap;
+}
+ 
+/* Formulario */
+.formulario-contacto{
+  background: white;
+  border-radius: 18px;
+  padding: 35px 40px;
+  flex: 1 1 500px;
+  box-shadow: 0 8px 20px rgba(6,34,85,.08);
+}
+ 
+.formulario-contacto h3{
+  color: #062255;
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: .5px;
+  position: relative;
+  padding-bottom: 14px;
+  margin-bottom: 25px;
+}
+ 
+.formulario-contacto h3::after{
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 55px;
+  height: 4px;
+  background: #062255;
+  border-radius: 4px;
+}
+ 
+.campo{
+  margin-bottom: 22px;
+  display: flex;
+  flex-direction: column;
+}
+ 
+.fila-doble{
+  display: flex;
+  gap: 20px;
+}
+ 
+.fila-doble .campo{
+  flex: 1;
+}
+ 
+.campo label{
+  color: #062255;
+  font-weight: 700;
+  font-size: .95rem;
+  margin-bottom: 8px;
+}
+ 
+.campo input,
+.campo select{
+  border: 1px solid #d8dce8;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-family: 'Poppins', sans-serif;
+  font-size: .95rem;
+  color: #333;
+  background: white;
+}
+ 
+.campo input::placeholder{
+  color: #a3a8bd;
+}
+ 
+.campo input:focus,
+.campo select:focus{
+  outline: none;
+  border-color: #4d8dff;
+}
+ 
+/* Textarea del mensaje */
+.campo textarea{
+  border: 1px solid #d8dce8;
+  border-radius: 8px;
+  padding: 14px;
+  font-family: 'Poppins', sans-serif;
+  font-size: .95rem;
+  color: #333;
+  background: white;
+  resize: vertical;
+  min-height: 150px;
+}
+ 
+.campo textarea::placeholder{
+  color: #a3a8bd;
+}
+ 
+.campo textarea:focus{
+  outline: none;
+  border-color: #4d8dff;
+}
+ 
+/* Botón enviar mensaje */
+.btn-enviar{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  background: #062255;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 16px 20px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background .3s ease;
+  margin-top: 6px;
+}
+ 
+.btn-enviar:hover{
+  background: #0a3178;
+}
+ 
+.nota-privacidad{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #a3a8bd;
+  font-size: .85rem;
+  margin-top: 14px;
+}
+ 
+/* =====================================
+   SECCIÓN APARTE: MENSAJE + UBICACIÓN
+===================================== */
+.contacto-mensaje-ubicacion{
+  display: flex;
+  gap: 30px;
+  align-items: stretch;
+  background: #eef1fb;
+  padding: 0 40px 60px;
+  flex-wrap: wrap;
+}
+ 
+.mensaje-contacto{
+  background: white;
+  border-radius: 18px;
+  padding: 35px 40px;
+  flex: 1 1 500px;
+  box-shadow: 0 8px 20px rgba(6,34,85,.08);
+}
+ 
+.mensaje-contacto h3{
+  color: #062255;
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: .5px;
+  margin-bottom: 20px;
+}
+ 
+.mensaje-contacto .campo{
+  margin-bottom: 22px;
+}
+ 
+/* Columna lateral: redes + ubicación + mascota */
+.contacto-lateral{
+  flex: 1 1 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+ 
+.redes-sociales{
+  background: white;
+  border-radius: 18px;
+  padding: 30px 35px;
+  box-shadow: 0 8px 20px rgba(6,34,85,.08);
+}
+ 
+.redes-sociales h3{
+  color: #062255;
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: .5px;
+  margin-bottom: 22px;
+}
+ 
+.redes-iconos{
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+ 
+.red-social{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #062255;
+  font-weight: 600;
+  font-size: .85rem;
+}
+ 
+.red-social i{
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  color: white;
+  transition: transform .3s ease;
+}
+ 
+.red-social:hover i{
+  transform: translateY(-4px);
+}
+ 
+.red-social .fa-facebook{ background: #1877f2; }
+.red-social .fa-instagram{ background: radial-gradient(circle at 30% 110%, #fdf497, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
+.red-social .fa-tiktok{ background: #010101; }
+.red-social .fa-youtube{ background: #ff0000; }
+ 
+/* Ubicación */
+.ubicacion-contacto{
+  background: white;
+  border-radius: 18px;
+  padding: 30px 35px;
+  box-shadow: 0 8px 20px rgba(6,34,85,.08);
+  flex: 1 1 350px;
+}
+ 
+.ubicacion-contacto h3{
+  color: #062255;
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: .5px;
+  margin-bottom: 20px;
+}
+ 
+.ubicacion-imagen{
+  width: 100%;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(6,34,85,.1);
+}
+ 
+.ubicacion-imagen img{
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+ 
+.mascota-contacto{
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+ 
+.mascota-contacto img{
+  max-width: 260px;
+  width: 100%;
+  height: auto;
+}
+ 
+/* =====================================
+   PREGUNTAS FRECUENTES
+===================================== */
+.faq-seccion{
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  background: #eef1fb;
+  padding: 0 40px 60px;
+  flex-wrap: wrap;
+}
+ 
+.faq-preguntas{
+  flex: 1 1 600px;
+}
+ 
+.faq-preguntas h2{
+  color: #062255;
+  font-size: 1.7rem;
+  font-weight: 800;
+  letter-spacing: .5px;
+  position: relative;
+  padding-bottom: 14px;
+  margin-bottom: 25px;
+}
+ 
+.faq-preguntas h2::after{
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 55px;
+  height: 4px;
+  background: #062255;
+  border-radius: 4px;
+}
+ 
+.faq-item{
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(6,34,85,.06);
+  margin-bottom: 18px;
+  overflow: hidden;
+}
+ 
+.faq-pregunta{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 20px 22px;
+  text-align: left;
+  font-family: 'Poppins', sans-serif;
+}
+ 
+.faq-icono-circulo{
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: #062255;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.1rem;
+}
+ 
+.faq-texto{
+  flex: 1;
+}
+ 
+.faq-texto h4{
+  color: #062255;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+ 
+.faq-texto p{
+  color: #555;
+  font-size: .9rem;
+  line-height: 1.5;
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height .3s ease, opacity .3s ease;
+}
+ 
+.faq-item.activo .faq-texto p{
+  max-height: 100px;
+  opacity: 1;
+}
+ 
+.faq-toggle{
+  flex-shrink: 0;
+  color: #062255;
+  font-size: 1.2rem;
+  transition: transform .3s ease;
+}
+ 
+.faq-item.activo .faq-toggle{
+  transform: rotate(180deg);
+}
+ 
+/* Panel de ayuda inmediata */
+.ayuda-inmediata{
+  flex: 1 1 320px;
+  background: linear-gradient(160deg, #dce6fb, #eaf0fc);
+  border-radius: 18px;
+  padding: 35px 30px;
+  text-align: left;
+  box-shadow: 0 8px 20px rgba(6,34,85,.08);
+  position: relative;
+  overflow: hidden;
+}
+ 
+.ayuda-inmediata h3{
+  color: #4d8dff;
+  font-size: 1.4rem;
+  font-weight: 800;
+  margin-bottom: 16px;
+  max-width: 260px;
+}
+ 
+.ayuda-inmediata p{
+  color: #062255;
+  font-weight: 600;
+  font-size: .95rem;
+  line-height: 1.5;
+  max-width: 220px;
+  margin-bottom: 25px;
+}
+ 
+.ayuda-icono{
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: #2f7cf6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2.4rem;
+  margin: 0 auto 30px;
+  box-shadow: 0 10px 25px rgba(47,124,246,.35);
+}
+ 
+.btn-chat{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  background: #062255;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 14px 20px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: .95rem;
+  cursor: pointer;
+  transition: background .3s ease;
+}
+ 
+.btn-chat:hover{
+  background: #0a3178;
+}
+ 
+/* =====================================
+   RESPONSIVE
+===================================== */
+@media (max-width: 900px){
+  .contacto-banner{
+    flex-direction: column;
+    text-align: center;
+    padding: 30px;
+  }
+  .contacto-imagen{
+    width: 100%;
+    margin-top: 20px;
+  }
+  .contacto-tarjetas{
+    flex-direction: column;
+    align-items: center;
+  }
+  .contacto-inferior{
+    flex-direction: column;
+    padding: 0 20px 40px;
+  }
+  .contacto-mensaje-ubicacion{
+    flex-direction: column;
+    padding: 0 20px 40px;
+  }
+  .redes-iconos{
+    justify-content: space-around;
+  }
+  .faq-seccion{
+    flex-direction: column;
+    padding: 0 20px 40px;
+  }
+}

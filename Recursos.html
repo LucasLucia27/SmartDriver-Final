@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Driver</title>
+ 
+    <link rel="stylesheet" href="recursos.css">
+ 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ 
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="img/Favicon.png">
+ 
+    <!-- Leaflet (mapa interactivo real, sin necesidad de API key) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+ 
+<body>
+ 
+    <!-- ================= HEADER ================= -->
+ 
+    <header>
+ 
+        <div class="logo">
+            <img src="img/SMART_DRIVER__3_-removebg-preview.png" alt="Smart Driver">
+            <h1>SMARTDRIVER</h1>
+        </div>
+ 
+        <nav class="menu">
+            <a id="navInicio" href="welcome.html">INICIO</a>
+            <a id="navCatalogo" href="catalogo.html">CATÁLOGO</a>
+            <a id="navRecursos" href="Recursos.html">RECURSOS</a>
+            <a id="navContacto" href="contactos.html">CONTACTO</a>
+ 
+            <button id="idiomaBtnEs" class="idioma-btn">
+                <img src="img/ESP.png" alt="Español">
+            </button>
+ 
+            <button id="idiomaBtnEN" class="idioma-btn">
+                <img src="img/UK.png" alt="English">
+            </button>
+        </nav>
+ 
+    </header>
+    <!-- ================= HERO ================= -->
+ 
+    <section class="hero">
+ 
+        <div class="hero-contenido">
+            <h1 id="recursos">RECURSOS AUTOMOTRICES</h1>
+            <p id="texto">
+                Servicios, herramientas y conocimientos para cualquier conductor.
+            </p>
+            <div  class="barra_de_busqueda">
+                <span class="icono-busqueda"></span>
+                <input
+                  type="text"
+                  id="busqueda"
+                  placeholder="busca talleres,trámites, servicios o articulos...">
+                  <button id="btnBuscar">
+    <i class="fa-solid fa-magnifying-glass"></i>
+           </button>
+                     
+                  </button>
+            </div>
+        </div>
+ 
+    </section>
+ 
+    <!-- ================= ACCESOS RAPIDOS ================= -->
+ 
+<section class="accesos-rapidos">
+ 
+    <div class="titulo-seccion">
+        <div class="icono-titulo">
+            <i class="fa-solid fa-users-gear"></i>
+        </div>
+        <h2 id="acceso">ACCESOS RÁPIDOS</h2>
+    </div>
+   
+    <div class="grid-accesos">
+ 
+        <div class="card" id="cardTalleres">
+            <div class="icono azul">
+                <img src="img/imagen 1.png" alt="Talleres">
+            </div>
+            <h3 id="talleres">TALLERES</h3>
+            <p id="texto2">Encuentra talleres cerca de ti</p>
+            <span class="linea azul"></span>
+        </div>
+ 
+        <div class="card" id="cardConcesionarios">
+            <div class="icono verde">
+                <img src="img/imagen 2.png" alt="Concesionarios">
+            </div>
+            <h3 id="concesionarios">CONCESIONARIOS</h3>
+            <p id="texto3">Explora marcas y concesionarios</p>
+            <span class="linea verde"></span>
+        </div>
+ 
+        <div class="card" id="cardGasolineras">
+            <div class="icono naranja">
+                <img src="img/imagen 3.png" alt="Gasolineras">
+            </div>
+            <h3 id="gasolineras">GASOLINERAS</h3>
+            <p id="texto4">Ubicaciones y precios de combustible</p>
+            <span class="linea naranja"></span>
+        </div>
+ 
+        <div class="card" id="cardCentros">
+            <div class="icono morado">
+                <img src="img/imagen 4.png" alt="Centros de carga">
+            </div>
+            <h3 id="centros">CENTROS DE CARGA</h3>
+            <p id="texto5">Estaciones de carga para vehículos eléctricos</p>
+            <span class="linea morado"></span>
+        </div>
+ 
+        <div class="card" id="cardLlantas">
+            <div class="icono amarillo">
+                <img src="img/imagen 5.png" alt="Llantas y repuestos">
+            </div>
+            <h3 id="Llantas">LLANTAS Y REPUESTOS</h3>
+            <p id="texto6">Tiendas y servicios especializados</p>
+            <span class="linea amarillo"></span>
+        </div>
+ 
+    </div>
+ 
+</section>
+ 
+<!-- ================= APRENDE ================= -->
+ 
+<section class="aprende-vehiculos">
+ 
+    <div class="titulo-seccion">
+        <div class="icono-titulo">
+            <i class="fa-solid fa-id-card"></i>
+        </div>
+ 
+        <h2 id="aprende">APRENDE SOBRE VEHÍCULOS</h2>
+    </div>
+  
+    <div class="contenedor-aprende">
+ 
+        <!-- IZQUIERDA -->
+ 
+        <div class="resources-left">
+ 
+            <div class="card-aprende mantenimiento">
+                <button onclick="window.location.href='mantenimiento.html'">
+ 
+                <div class="overlay"></div>
+ 
+                <div class="card-contenido">
+ 
+                    <h3 id="mantenimiento">
+                        Mantenimiento Básico
+                    </h3>
+ 
+                </div>
+ 
+            </div>
+ 
+            <div class="card-aprende conduccion">
+                <button onclick="window.location.href='conducción-seguridad.html'">
+ 
+ 
+                <div class="overlay"></div>
+ 
+                <div class="card-contenido">
+ 
+                    <h3 id="conduccion">
+                        Conducción y Seguridad
+                    </h3>
+ 
+                </div>
+ 
+            </div>
+ 
+        </div>
+ 
+        <!-- CENTRO -->
+ 
+        <div class="resources-center">
+ 
+            <div class="card-aprende compra">
+                <button onclick="window.location.href='recursos-compra-venta.html'">
+ 
+                <div class="overlay"></div>
+ 
+                <div class="card-contenido">
+ 
+                    <h3 id="compra">
+                        Compra y Venta
+                    </h3>
+ 
+                </div>
+ 
+            </div>
+ 
+            <div class="card-aprende leyes">
+                <button onclick="window.location.href='leyes-normativas.html'">
+ 
+ 
+                <div class="overlay"></div>
+ 
+                <div class="card-contenido">
+ 
+                    <h3 id="leyes">
+                        Leyes y Normativas
+                    </h3>
+ 
+                </div>
+ 
+            </div>
+ 
+        </div>
+ 
+        <!-- VIDEOS -->
+ 
+        <div class="resources-right">
+ 
+            <div class="card-video video1">
+ 
+                <video class="video-fondo" autoplay muted loop playsinline>
+ 
+                    <source src="img/video1.mp4" type="video/mp4">
+ 
+                </video>
+ 
+                <div class="play-btn"></div>
+ 
+            </div>
+ 
+            <div class="card-video video2">
+ 
+                <video class="video-fondo" autoplay muted loop playsinline>
+ 
+                    <source src="img/video2.mp4" type="video/mp4">
+ 
+                </video>
+ 
+                <div class="play-btn"></div>
+ 
+            </div>
+ 
+        </div>
+ 
+    </div>
+ 
+</section>
+ 
+<!-- ================= MAPA DE SERVICIOS ================= -->
+ 
+<section class="mapa-servicios" id="mapaServicios">
+ 
+    <div class="titulo-seccion">
+        <div class="icono-titulo icono-mapa">
+    <i class="fa-solid fa-location-dot"></i>
+</div>
+ 
+        <h2 id="tituloMapaServicios">MAPA DE SERVICIOS</h2>
+    </div>
+ 
+    <div class="contenedor-mapa">
+ 
+        <!-- MAPA -->
+        <div class="mapa-caja">
+ 
+            <div id="mapaLeaflet"></div>
+ 
+            <div class="mapa-buscador-flotante">
+                <input type="text" id="buscarMapaTop" placeholder="Buscar en Google Maps">
+                <button id="btnBuscarMapaTop"><i class="fa-solid fa-magnifying-glass"></i></button>
+<span class="mapa-cap-icono"><i class="fa-solid fa-compass"></i></span>
+<span class="mapa-cap-icono"><i class="fa-solid fa-image"></i></span>
+            </div>
+ 
+            <div class="mapa-buscador-inferior">
+                <span class="icono-busqueda-mapa"><i class="fa-solid fa-magnifying-glass"></i></span>
+                <input type="text" id="buscarMapaBottom" placeholder="Buscar talleres, concesionarios, gasolinerías...">
+                <button id="btnBuscarMapaBottom"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+ 
+        </div>
+ 
+        <!-- PANEL DE FILTROS -->
+        <div class="mapa-panel">
+ 
+            <h3 id="tituloFiltro">¿Qué deseas buscar?</h3>
+ 
+            <ul class="filtros-mapa">
+ 
+                <li>
+    <label>
+        <input type="checkbox" class="filtro-check" data-categoria="talleres" checked>
+        <span class="check-visual azul-check"></span>
+        <span id="talleres2">Talleres</span>
+    </label>
+</li>
+ 
+                <li>
+                    <label>
+                        <input type="checkbox" class="filtro-check" data-categoria="gasolinerias" checked>
+                        <span class="check-visual naranja-check"></span>
+                        <span id="gasolinera2">Gasolineras</span>
+                    </label>
+                </li>
+ 
+                <li>
+                    <label>
+                        <input type="checkbox" class="filtro-check" data-categoria="carga" checked>
+                        <span class="check-visual morado-check"></span>
+                        <span id="centros2">Centros de carga</span>
+                    </label>
+                </li>
+ 
+                <li>
+                    <label>
+                        <input type="checkbox" class="filtro-check" data-categoria="concesionarios" checked>
+                        <span class="check-visual verde-check"></span>
+                       <span id="concesionario2">Concesionarios</span>
+                    </label>
+                </li>
+ 
+                <li>
+                    <label>
+                        <input type="checkbox" class="filtro-check" data-categoria="repuestos" checked>
+                        <span class="check-visual amarillo-check"></span>
+                        <span id="repuesto2">Repuestos</span>
+                    </label>
+                </li>
+ 
+            </ul>
+ 
+            <button id="btnAbrirMapa" class="btn-mapa-completo">
+               Abrir mapa interactivo <span class="icono-globo"><i class="fa-solid fa-globe"></i></span>
+              </button>
+ 
+        </div>
+ 
+    </div>
+ 
+</section>
+
+<!-- ================= NOTICIAS Y EMERGENCIAS ================= -->
+
+<section class="noticias-emergencias">
+
+    <div class="titulo-seccion">
+        <div class="icono-titulo icono-megafono">
+            <i class="fa-solid fa-bullhorn"></i>
+        </div>
+        <h2 id="tituloNoticias">NOTICIAS Y EMERGENCIAS</h2>
+    </div>
+
+    <div class="contenedor-noticias">
+
+        <!-- CAJA IZQUIERDA: NOTICIAS -->
+        <div class="noticias-caja">
+
+            <div class="noticias-header">
+                <h3 id="tituloNoticiasAuto">NOTICIAS AUTOMOTRICES</h3>
+                <a href="https://news.google.com/search?q=noticias%20automotrices%20panam%C3%A1&hl=es-419&gl=PA"
+                   target="_blank" rel="noopener" id="verTodasNoticias" class="ver-todas">Ver todas</a>
+            </div>
+
+            <div class="noticia-item">
+                <img src="img/venta de autos.avif" alt="Venta de autosz nuevos en Panamá">
+                <div class="noticia-info">
+                    <a href="https://www.prensa.com/economia/la-venta-de-autos-nuevos-apunta-a-otro-record-en-2026/"
+                       target="_blank" rel="noopener" class="noticia-titulo">
+                        La venta de autos nuevos apunta a otro récord en 2026
+                    </a>
+                    <span class="noticia-fecha">23 de marzo de 2026</span>
+                </div>
+            </div>
+
+            <div class="noticia-item">
+                <img src="img/crecimiento.webp" alt="Ventas de autos crecen impulsadas por SUVs y marcas asiáticas">
+                <div class="noticia-info">
+                    <a href="https://www.laestrella.com.pa/economia/ventas-de-autos-nuevos-en-panama-crecen-un-127-a-mayo-de-2026-impulsadas-por-suvs-y-marcas-asiaticas-OF23409689"
+                       target="_blank" rel="noopener" class="noticia-titulo">
+                        Ventas de autos nuevos en Panamá crecen un 12.7% impulsadas por SUVs y marcas asiáticas
+                    </a>
+                    <span class="noticia-fecha">19 de junio de 2026</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- CAJA DERECHA: EMERGENCIA -->
+        <div class="emergencia-caja">
+
+            <div class="emergencia-icono">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+            </div>
+
+            <h3 id="tituloEmergencia">¿EMERGENCIA EN LA VÍA?</h3>
+            <p id="textoEmergencia">Estamos para ayudarte</p>
+
+            <img src="img/grua-emergencia.png" alt="Grúa de emergencia" class="emergencia-img">
+
+            <a href="tel:+5076906-6728" class="btn-llamar">
+                <i class="fa-solid fa-phone"></i>
+                <span id="btnLlamar">Llamar Ahora</span>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+ 
+<!-- ================= CONTACTO ================= -->
+  <section class="contacto" id="contacto">
+    <span id="contactoTag" class="contacto-tag">CONTACTO</span>
+    <h2 id="contactoTitle">Estamos para ayudarte</h2>
+    <p  id="contactoDescription" class="contacto-sub">¿Tienes preguntas o deseas más información sobre nuestros vehículos y servicios?</p>
+
+    <div class="contacto-cards">
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/direccion.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-solid fa-map-location-dot"></i>
+        </div>
+        <h3 id="direccionTitle">Dirección</h3>
+        <p id="direccionDescription">Centro Supérate David FEGRJ</p>
+      </div>
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/telefono.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-solid fa-phone"></i>
+        </div>
+        <h3 id="telefonoTitle">Teléfono</h3>
+        <p>6906-6728</p>
+      </div>
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/correo.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-regular fa-envelope"></i>
+        </div>
+        <h3 id="correoTitle">Correo</h3>
+        <p id="correoDescription">Smart.Driver2027@outlook.com</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+
+      <div class="footer-col footer-brand">
+        <img src="img/SMART_DRIVER__3_-removebg-preview.png" alt="Smart Driver" onerror="this.style.display='none'">
+        <div class="footer-brand-text">
+          <b>SMART<span class="accent">DRIVER</span></b>
+          <span id="footerDescription">Conduce informado, llega seguro</span>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-col footer-hours">
+        <div class="clock-icon"><i class="fa-regular fa-clock"></i></div>
+        <div>
+          <b id="horarioTitle">Lunes a Viernes</b>
+          <span>8:00 a.m. - 6:00 p.m.</span>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-col footer-social">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#" aria-label="Facebook" class="fb-circle"><i class="fa-brands fa-facebook-f"></i></a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span id="copy">Copyright@SmartDriver</span>
+    </div>
+
+  </footer>
+
+  
+<script src="Recursos.js"></script>
+ 
+<!-- Leaflet (motor del mapa interactivo) -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="mapa-servicios.js"></script>
+</body>
+</html>
